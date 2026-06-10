@@ -14,10 +14,19 @@ class WarehouseConfig:
     size: int = 16                          # 随机地图尺寸（未提供 map_str 时使用）
     density: float = 0.3                    # 随机地图障碍密度
     seed: Optional[int] = 42                # 随机种子
+    map_file_path: Optional[str] = None     # 外部数字地图文件路径（0=空地,1=障碍,2=送检点）
+    randomize_start_goal: bool = False  # False=方案A(固定起止点), True=方案B(随机起止点)
+
+    # ========== 仓库地图参数 ==========
+    use_warehouse_map: bool = False         # True: 用货架+巷道布局, False: 用随机密度地图
+    aisle_width: int = 2                    # 巷道宽度
+    shelf_width: int = 2                    # 货架宽度
+    num_aisles: int = 3                     # 纵向巷道数
+    cross_aisles: int = 2                   # 横向主巷道数
 
     # ========== 智能体配置 ==========
-    num_agents: int = 8                     # AGV 数量
-    obs_radius: int = 3                     # 观测半径（泡泡圈大小）
+    num_agents: int = 4                     # AGV 数量
+    obs_radius: int = 2                     # 观测半径（泡泡圈大小）
     max_episode_steps: int = 128            # 最大 episode 步数
 
     # ========== 碰撞系统 ==========
@@ -31,13 +40,13 @@ class WarehouseConfig:
     # two_stage: 两段式（起点→取货点→放置点）
 
     # ========== 永久障碍物配置（可开关） ==========
-    enable_permanent_obstacles: bool = False    # 是否启用永久障碍物
+    enable_permanent_obstacles: bool = True     # 是否启用永久障碍物
     permanent_obs_spawn_prob: float = 0.02        # 每步生成概率
     permanent_obs_density: float = 0.05           # 初始障碍密度（占地图比例）
     permanent_obs_on_path_prob: float = 0.8       # 障碍出现在 CBS 路径上的概率
 
     # ========== 接口配置 ==========
-    integration: str = "PettingZoo"         # PettingZoo / gymnasium / PyMARL
+    integration: Optional[str] = None       # None (Gymnasium API) / PettingZoo / PyMARL
 
     # ========== 可视化配置 ==========
     render_mode: Optional[str] = None       # human / None
@@ -49,24 +58,3 @@ class WarehouseConfig:
             lines = self.map_str.strip().split("\n")
             return len(lines)
         return self.size
-
-    def get_default_map(self) -> str:
-        """返回默认仓储地图"""
-        return """
-................
-................
-.....######.....
-.....#......#...
-.....#......#...
-.....#......#...
-.....########...
-................
-.....########...
-.....#......#...
-.....#......#...
-.....#......#...
-.....########...
-................
-................
-................
-""".strip()

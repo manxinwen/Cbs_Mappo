@@ -3,7 +3,7 @@
 处理地图解析、坐标转换、路径可视化等
 """
 import numpy as np
-from typing import List, Tuple, Set, Optional
+from typing import List, Tuple
 
 
 class GridParser:
@@ -62,6 +62,32 @@ class GridParser:
                     empty.append((i, j))
         return empty
 
+    @classmethod
+    def parse_numeric_map(cls, filepath: str):
+        """解析数字地图文件 (0=空地, 1=障碍, 2=送检点).
+
+        Returns:
+            grid: numpy数组, 0=空地, 1=障碍
+            inspection_points: List[(row, col)], 所有标记为2的坐标
+        """
+        with open(filepath, "r") as f:
+            lines = [line.strip() for line in f if line.strip()]
+
+        rows = len(lines)
+        cols = len(lines[0])
+        grid = np.zeros((rows, cols), dtype=np.int32)
+        inspection_points = []
+
+        for i, line in enumerate(lines):
+            for j, ch in enumerate(line):
+                if ch == "1":
+                    grid[i, j] = 1
+                elif ch == "2":
+                    grid[i, j] = 0
+                    inspection_points.append((i, j))
+
+        return grid, inspection_points
+
 
 def manhattan_distance(p1: Tuple[int, int], p2: Tuple[int, int]) -> int:
     """曼哈顿距离"""
@@ -99,23 +125,6 @@ def get_local_grid(
     return local
 
 
-def is_valid_move(
-    grid: np.ndarray, 
-    pos: Tuple[int, int], 
-    new_pos: Tuple[int, int]
-) -> bool:
-    """检查移动是否合法（不越界、不撞墙）"""
-    rows, cols = grid.shape
-    ni, nj = new_pos
-
-    if not (0 <= ni < rows and 0 <= nj < cols):
-        return False
-    if grid[ni, nj] == 1:
-        return False
-
-    return True
-
-
 def get_neighbors(
     grid: np.ndarray, 
     pos: Tuple[int, int]
@@ -132,3 +141,18 @@ def get_neighbors(
             neighbors.append((ni, nj))
 
     return neighbors
+
+
+def path_to_action(current_pos: Tuple[int, int], next_pos: Tuple[int, int]) -> int:
+    dr = next_pos[0] - current_pos[0]
+    dc = next_pos[1] - current_pos[1]
+    if dr == -1 and dc == 0:
+        return 0
+    elif dr == 1 and dc == 0:
+        return 1
+    elif dr == 0 and dc == -1:
+        return 2
+    elif dr == 0 and dc == 1:
+        return 3
+    else:
+        return 4

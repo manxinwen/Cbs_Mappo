@@ -1,0 +1,43 @@
+[
+  {
+    "algo": "mappo",
+    "name": "Pure MAPPO",
+    "output_dir": "C:\\Users\\manxw\\Desktop\\cbs\\cbs_-mappo\\results\\all_experiments\\seed20_n6_map\\mappo",
+    "returncode": 120,
+    "elapsed_seconds": 1685.2058041095734,
+    "metrics": {
+      "success_rate": 40.0,
+      "soc": 81.0,
+      "final_reward": -31.17
+    }
+  },
+  {
+    "algo": "hybrid",
+    "name": "CBS-Hybrid",
+    "output_dir": "C:\\Users\\manxw\\Desktop\\cbs\\cbs_-mappo\\results\\all_experiments\\seed20_n6_map\\hybrid",
+    "returncode": 120,
+    "elapsed_seconds": 1165.7290465831757,
+    "metrics": {
+      "success_rate": 86.7,
+      "soc": 50.2,
+      "final_reward": 125.07,
+      "total_replan": 0
+    }
+  },
+  {
+    "algo": "cbs",
+    "name": "Pure CBS",
+    "output_dir": "C:\\Users\\manxw\\Desktop\\cbs\\cbs_-mappo\\results\\all_experiments\\seed20_n6_map\\cbs",
+    "returncode": 120,
+    "elapsed_seconds": 35.810691595077515,
+    "metrics": {
+      "final_reward": 123.82,
+      "total_replan": 0,
+      "eval_reward": 124.99,
+      "eval_reward_std": 2.38,
+      "eval_length": 19.6,
+      "eval_collision": 5.4,
+      "eval_replan": 0.0
+    }
+  }
+]
