@@ -5,651 +5,651 @@ AGV 数量: 6
 [地图] 静态地图已保存: C:\Users\manxw\Desktop\cbs\cbs_-mappo\results\all_experiments\seed20_n6_map\mappo\maps\static\mappo_6agv_seed20.png
 
 开始训练 MAPPO 基线 (agents=6, seed=20, episodes=4000)...
-Episode 20/4000 (0%) | Reward: -55.30 | Eval: -177.26 +/- 105.16 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0088/1.7819 | Time: 1.23s
-Episode 40/4000 (1%) | Reward: -34.00 | Eval: -50.52 +/- 2.39 | SR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0118/10.6311 | Time: 1.17s
-Episode 60/4000 (2%) | Reward: -33.70 | Eval: -49.98 +/- 1.00 | SR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0136/10.5847 | Time: 1.18s
-Episode 80/4000 (2%) | Reward: -59.70 | Eval: -49.80 +/- 0.42 | SR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0110/22.8398 | Time: 1.14s
+Episode 20/4000 (0%) | Reward: -50.40 | Eval: -46.78 +/- 8.54 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0087/1.5856 | Time: 1.20s
+Episode 40/4000 (1%) | Reward: -51.30 | Eval: -92.82 +/- 84.84 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0115/1.9196 | Time: 1.13s
+Episode 60/4000 (2%) | Reward: -42.00 | Eval: -45.04 +/- 9.01 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0083/12.0604 | Time: 1.16s
+Episode 80/4000 (2%) | Reward: -46.60 | Eval: -97.98 +/- 95.16 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0109/10.1878 | Time: 1.18s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 100 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
   Arrival:         [0, 0, 0, 0, 0, 0]
   ArrivalSteps:    [-1, -1, -1, -1, -1, -1]
-  Collisions:      [0, 6, 6, 1, 1, 0]
-  DistToGoal:      [9, 15, 15, 7, 10, 4]
-  RewardBreakdown: arrival=0.0 distance=0.6 step=-0.6 collision=0.0 timeout=-12.0 | total=-12.0
+  Collisions:      [0, 2, 1, 1, 0, 0]
+  DistToGoal:      [5, 9, 14, 7, 9, 13]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-12.0 | total=-12.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 100/4000 (2%) | Reward: -74.20 | Eval: -45.70 +/- 9.10 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0149/4.3549 | Time: 1.20s
-Episode 120/4000 (3%) | Reward: -92.50 | Eval: -40.52 +/- 10.79 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0112/11.5812 | Time: 1.16s
-Episode 140/4000 (4%) | Reward: -14.80 | Eval: -94.68 +/- 88.11 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0062/18.5543 | Time: 1.44s
-Episode 160/4000 (4%) | Reward: -72.50 | Eval: -99.50 +/- 97.45 | SR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0122/3.5547 | Time: 1.17s
-Episode 180/4000 (4%) | Reward: -66.50 | Eval: -93.48 +/- 88.57 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0187/2.6805 | Time: 1.15s
+Episode 100/4000 (2%) | Reward: -53.60 | Eval: -48.66 +/- 1.41 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0161/1.2642 | Time: 1.15s
+Episode 120/4000 (3%) | Reward: -74.50 | Eval: -49.44 +/- 0.92 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0149/6.4949 | Time: 1.15s
+Episode 140/4000 (4%) | Reward: -25.70 | Eval: -49.56 +/- 1.22 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0067/8.4576 | Time: 1.15s
+Episode 160/4000 (4%) | Reward: -23.40 | Eval: -93.66 +/- 100.37 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0073/11.4570 | Time: 1.16s
+Episode 180/4000 (4%) | Reward: -59.80 | Eval: -98.26 +/- 100.07 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0127/2.6755 | Time: 1.16s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 200 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
   Arrival:         [0, 0, 0, 0, 0, 0]
   ArrivalSteps:    [-1, -1, -1, -1, -1, -1]
-  Collisions:      [7, 7, 1, 0, 1, 0]
-  DistToGoal:      [12, 8, 9, 17, 6, 7]
-  RewardBreakdown: arrival=0.0 distance=0.9 step=-0.6 collision=0.0 timeout=-12.0 | total=-11.7
+  Collisions:      [7, 7, 1, 2, 1, 2]
+  DistToGoal:      [8, 9, 1, 9, 3, 8]
+  RewardBreakdown: arrival=0.0 distance=0.6 step=-0.6 collision=0.0 timeout=-12.0 | total=-12.0
 ──────────────────────────────────────────────────────────────────────
 
-Episode 200/4000 (5%) | Reward: -81.50 | Eval: -48.96 +/- 1.49 | SR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0055/5.6017 | Time: 1.16s
-Episode 220/4000 (6%) | Reward: -41.10 | Eval: -40.46 +/- 10.47 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0116/5.4588 | Time: 1.18s
-Episode 240/4000 (6%) | Reward: -41.50 | Eval: -40.64 +/- 10.25 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0125/1.0030 | Time: 1.16s
-Episode 260/4000 (6%) | Reward: -95.90 | Eval: -45.16 +/- 8.25 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0113/8.4424 | Time: 1.16s
-Episode 280/4000 (7%) | Reward: -45.70 | Eval: -44.32 +/- 8.85 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0083/12.9183 | Time: 1.19s
+Episode 200/4000 (5%) | Reward: -81.70 | Eval: -97.76 +/- 96.67 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0164/7.5170 | Time: 1.15s
+Episode 220/4000 (6%) | Reward: -23.20 | Eval: -43.42 +/- 7.74 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0145/11.1832 | Time: 1.14s
+Episode 240/4000 (6%) | Reward: -55.00 | Eval: -94.60 +/- 93.05 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0137/2.0711 | Time: 1.17s
+Episode 260/4000 (6%) | Reward: -51.60 | Eval: -91.04 +/- 96.93 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0177/1.4691 | Time: 1.14s
+Episode 280/4000 (7%) | Reward: -108.00 | Eval: -93.26 +/- 91.13 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0167/34.4574 | Time: 1.13s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 300 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
   Arrival:         [0, 0, 0, 0, 0, 0]
   ArrivalSteps:    [-1, -1, -1, -1, -1, -1]
-  Collisions:      [8, 8, 0, 0, 0, 0]
-  DistToGoal:      [9, 14, 6, 5, 2, 13]
+  Collisions:      [1, 1, 1, 0, 0, 1]
+  DistToGoal:      [8, 11, 4, 5, 9, 3]
   RewardBreakdown: arrival=0.0 distance=0.3 step=-0.6 collision=0.0 timeout=-12.0 | total=-12.3
 ──────────────────────────────────────────────────────────────────────
 
-Episode 300/4000 (8%) | Reward: -79.40 | Eval: -44.50 +/- 8.84 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0101/8.1533 | Time: 1.16s
-Episode 320/4000 (8%) | Reward: -28.80 | Eval: -43.90 +/- 9.44 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0125/8.8968 | Time: 1.17s
-Episode 340/4000 (8%) | Reward: -53.50 | Eval: -47.82 +/- 1.75 | SR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0109/1.1772 | Time: 1.16s
-Episode 360/4000 (9%) | Reward: -72.00 | Eval: -91.94 +/- 96.18 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0177/17.3570 | Time: 1.14s
-Episode 380/4000 (10%) | Reward: -64.70 | Eval: -49.44 +/- 0.79 | SR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0177/4.2666 | Time: 1.17s
+Episode 300/4000 (8%) | Reward: -53.30 | Eval: -95.28 +/- 96.54 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0151/1.1727 | Time: 1.16s
+Episode 320/4000 (8%) | Reward: -10.70 | Eval: -90.06 +/- 102.67 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0139/17.3599 | Time: 1.15s
+Episode 340/4000 (8%) | Reward: -28.00 | Eval: -95.60 +/- 99.42 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0070/9.0412 | Time: 1.19s
+Episode 360/4000 (9%) | Reward: -15.80 | Eval: -91.44 +/- 89.45 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0051/4.5001 | Time: 1.16s
+Episode 380/4000 (10%) | Reward: -8.00 | Eval: -95.06 +/- 97.88 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0137/17.7760 | Time: 1.15s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 400 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [1, 0, 0, 0, 0, 0]
-  ArrivalSteps:    [10, -1, -1, -1, -1, -1]
-  Collisions:      [0, 0, 0, 0, 0, 0]
-  DistToGoal:      [0, 2, 4, 5, 3, 7]
-  RewardBreakdown: arrival=0.0 distance=0.3 step=-0.6 collision=0.0 timeout=-10.0 | total=-10.3
+  Arrival:         [1, 1, 1, 0, 0, 0]
+  ArrivalSteps:    [63, 22, 30, -1, -1, -1]
+  Collisions:      [4, 0, 0, 0, 4, 0]
+  DistToGoal:      [0, 0, 0, 6, 1, 2]
+  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=-4.0 timeout=-6.0 | total=-10.9
 ──────────────────────────────────────────────────────────────────────
 
-Episode 400/4000 (10%) | Reward: -27.20 | Eval: -49.44 +/- 0.52 | SR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0177/6.1699 | Time: 1.16s
-Episode 420/4000 (10%) | Reward: -55.40 | Eval: -43.60 +/- 9.15 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0168/13.8197 | Time: 1.15s
-Episode 440/4000 (11%) | Reward: -44.20 | Eval: -47.88 +/- 1.55 | SR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0097/14.8670 | Time: 1.15s
-Episode 460/4000 (12%) | Reward: -46.40 | Eval: -46.92 +/- 2.27 | SR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0105/0.7461 | Time: 1.15s
-Episode 480/4000 (12%) | Reward: 4.30 | Eval: -92.16 +/- 99.34 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0085/16.2886 | Time: 1.15s
+Episode 400/4000 (10%) | Reward: 2.90 | Eval: -143.30 +/- 119.12 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0144/22.5834 | Time: 1.16s
+Episode 420/4000 (10%) | Reward: -45.60 | Eval: -47.52 +/- 0.94 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0155/7.1034 | Time: 1.14s
+Episode 440/4000 (11%) | Reward: -2.60 | Eval: -94.76 +/- 98.03 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0157/18.4443 | Time: 1.16s
+Episode 460/4000 (12%) | Reward: 5.30 | Eval: -90.30 +/- 88.37 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0092/15.1913 | Time: 1.19s
+Episode 480/4000 (12%) | Reward: 39.00 | Eval: -96.04 +/- 98.79 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0102/31.3245 | Time: 1.26s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 500 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 0, 0, 0, 0, 0]
-  ArrivalSteps:    [-1, -1, -1, -1, -1, -1]
-  Collisions:      [0, 0, 0, 1, 0, 1]
-  DistToGoal:      [5, 2, 4, 4, 3, 6]
-  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=0.0 timeout=-12.0 | total=-12.9
+  Arrival:         [0, 0, 0, 1, 0, 0]
+  ArrivalSteps:    [-1, -1, -1, 42, -1, -1]
+  Collisions:      [25, 0, 1, 2, 26, 2]
+  DistToGoal:      [5, 5, 3, 0, 4, 3]
+  RewardBreakdown: arrival=0.0 distance=-0.9 step=-0.6 collision=0.0 timeout=-10.0 | total=-11.5
 ──────────────────────────────────────────────────────────────────────
 
-Episode 500/4000 (12%) | Reward: -44.80 | Eval: -43.72 +/- 8.19 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0168/0.8973 | Time: 1.15s
-Episode 520/4000 (13%) | Reward: -24.90 | Eval: -42.88 +/- 7.96 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0084/2.8146 | Time: 1.16s
-Episode 540/4000 (14%) | Reward: -36.00 | Eval: -91.68 +/- 90.24 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0109/0.8116 | Time: 1.16s
-Episode 560/4000 (14%) | Reward: -59.40 | Eval: -135.46 +/- 117.35 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0101/4.5235 | Time: 1.15s
-Episode 580/4000 (14%) | Reward: -39.30 | Eval: -89.72 +/- 97.40 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0083/0.6174 | Time: 1.15s
+Episode 500/4000 (12%) | Reward: -130.50 | Eval: -94.78 +/- 100.02 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0118/65.0647 | Time: 1.17s
+Episode 520/4000 (13%) | Reward: -8.50 | Eval: -41.74 +/- 9.64 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0129/15.8396 | Time: 1.16s
+Episode 540/4000 (14%) | Reward: 48.50 | Eval: -40.60 +/- 8.87 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0192/20.6862 | Time: 1.15s
+Episode 560/4000 (14%) | Reward: 2.60 | Eval: -41.86 +/- 9.00 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0098/17.1386 | Time: 1.15s
+Episode 580/4000 (14%) | Reward: -222.30 | Eval: -45.78 +/- 1.85 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0136/148.2911 | Time: 1.16s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 600 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 1, 0, 0, 0, 0]
-  ArrivalSteps:    [-1, 17, -1, -1, -1, -1]
-  Collisions:      [0, 0, 1, 0, 1, 0]
-  DistToGoal:      [2, 0, 2, 11, 9, 6]
-  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-10.0 | total=-10.6
+  Arrival:         [0, 0, 1, 0, 0, 0]
+  ArrivalSteps:    [-1, -1, 1, -1, -1, -1]
+  Collisions:      [0, 18, 0, 20, 0, 2]
+  DistToGoal:      [17, 7, 0, 4, 3, 4]
+  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=0.0 timeout=-10.0 | total=-10.9
 ──────────────────────────────────────────────────────────────────────
 
-Episode 600/4000 (15%) | Reward: -18.00 | Eval: -41.86 +/- 7.78 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0082/8.6490 | Time: 1.19s
-Episode 620/4000 (16%) | Reward: 2.50 | Eval: -42.04 +/- 7.80 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0121/18.5553 | Time: 1.14s
-Episode 640/4000 (16%) | Reward: -23.40 | Eval: -87.70 +/- 94.44 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0083/10.5548 | Time: 1.14s
-Episode 660/4000 (16%) | Reward: 7.50 | Eval: -88.58 +/- 97.06 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0133/20.1319 | Time: 1.14s
-Episode 680/4000 (17%) | Reward: -12.10 | Eval: -89.18 +/- 97.22 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0105/22.9891 | Time: 1.17s
+Episode 600/4000 (15%) | Reward: -95.50 | Eval: -45.54 +/- 3.69 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0080/34.1192 | Time: 1.15s
+Episode 620/4000 (16%) | Reward: 75.50 | Eval: -37.72 +/- 10.36 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0158/37.4425 | Time: 1.15s
+Episode 640/4000 (16%) | Reward: 13.90 | Eval: -122.90 +/- 101.24 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0111/26.6565 | Time: 1.15s
+Episode 660/4000 (16%) | Reward: 1.20 | Eval: -92.96 +/- 98.99 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0116/14.6999 | Time: 1.17s
+Episode 680/4000 (17%) | Reward: -48.40 | Eval: -41.76 +/- 9.92 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0066/26.6376 | Time: 1.15s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 700 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
   Arrival:         [0, 0, 0, 0, 0, 0]
   ArrivalSteps:    [-1, -1, -1, -1, -1, -1]
-  Collisions:      [0, 1, 1, 0, 0, 0]
-  DistToGoal:      [2, 5, 13, 3, 5, 2]
+  Collisions:      [0, 0, 0, 0, 0, 0]
+  DistToGoal:      [2, 2, 3, 1, 2, 5]
   RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-12.0 | total=-12.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 700/4000 (18%) | Reward: -47.80 | Eval: -36.86 +/- 12.30 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0141/0.7829 | Time: 1.15s
-Episode 720/4000 (18%) | Reward: -34.40 | Eval: -131.30 +/- 114.44 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0087/8.6037 | Time: 1.20s
-Episode 740/4000 (18%) | Reward: 1.80 | Eval: -133.20 +/- 116.73 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0110/29.5163 | Time: 1.26s
-Episode 760/4000 (19%) | Reward: -16.00 | Eval: -88.94 +/- 96.76 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0081/14.9693 | Time: 1.14s
-Episode 780/4000 (20%) | Reward: 9.30 | Eval: -137.38 +/- 121.95 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0105/24.7298 | Time: 1.15s
+Episode 700/4000 (18%) | Reward: -39.00 | Eval: -139.86 +/- 191.68 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0109/1.2168 | Time: 1.16s
+Episode 720/4000 (18%) | Reward: -50.30 | Eval: -143.50 +/- 116.33 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0126/79.4725 | Time: 1.15s
+Episode 740/4000 (18%) | Reward: -45.70 | Eval: -39.40 +/- 9.60 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0135/2.6168 | Time: 1.17s
+Episode 760/4000 (19%) | Reward: 28.10 | Eval: -224.30 +/- 90.44 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0104/20.5104 | Time: 1.15s
+Episode 780/4000 (20%) | Reward: 52.50 | Eval: -180.44 +/- 118.65 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0175/21.9256 | Time: 1.15s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 800 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 0, 0, 0, 0, 0]
-  ArrivalSteps:    [-1, -1, -1, -1, -1, -1]
-  Collisions:      [0, 0, 0, 0, 13, 13]
-  DistToGoal:      [5, 2, 3, 4, 4, 3]
-  RewardBreakdown: arrival=0.0 distance=0.3 step=-0.6 collision=0.0 timeout=-12.0 | total=-12.3
+  Arrival:         [1, 0, 1, 0, 0, 0]
+  ArrivalSteps:    [9, -1, 8, -1, -1, -1]
+  Collisions:      [0, 0, 0, 9, 16, 7]
+  DistToGoal:      [0, 6, 0, 3, 2, 5]
+  RewardBreakdown: arrival=0.0 distance=-0.6 step=-0.6 collision=0.0 timeout=-8.0 | total=-9.2
 ──────────────────────────────────────────────────────────────────────
 
-Episode 800/4000 (20%) | Reward: -99.10 | Eval: -95.66 +/- 94.34 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0181/11.3496 | Time: 1.16s
-Episode 820/4000 (20%) | Reward: 0.20 | Eval: -180.06 +/- 110.22 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0108/15.7285 | Time: 1.15s
-Episode 840/4000 (21%) | Reward: -48.00 | Eval: -130.68 +/- 114.45 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0094/2.4588 | Time: 1.14s
-Episode 860/4000 (22%) | Reward: -23.50 | Eval: -39.76 +/- 7.84 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0146/10.4692 | Time: 1.16s
-Episode 880/4000 (22%) | Reward: -1.10 | Eval: -41.68 +/- 7.87 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0072/15.7406 | Time: 1.16s
+Episode 800/4000 (20%) | Reward: -67.10 | Eval: -87.46 +/- 97.11 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0155/33.7162 | Time: 1.15s
+Episode 820/4000 (20%) | Reward: 23.40 | Eval: -39.00 +/- 9.27 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0092/13.7539 | Time: 1.17s
+Episode 840/4000 (21%) | Reward: 106.20 | Eval: -88.80 +/- 100.51 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: 0.0313/26.2757 | Time: 1.13s
+Episode 860/4000 (22%) | Reward: 55.60 | Eval: -29.06 +/- 26.91 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0140/25.8246 | Time: 1.32s
+Episode 880/4000 (22%) | Reward: 27.30 | Eval: -81.90 +/- 103.11 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0127/16.1687 | Time: 1.16s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 900 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 1, 1, 1, 1, 1]
-  ArrivalSteps:    [-1, 16, 18, 13, 35, 1]
-  Collisions:      [0, 0, 0, 0, 0, 0]
-  DistToGoal:      [2, 0, 0, 0, 0, 0]
-  RewardBreakdown: arrival=0.0 distance=0.3 step=-0.6 collision=0.0 timeout=-2.0 | total=-2.3
+  Arrival:         [1, 0, 1, 1, 0, 1]
+  ArrivalSteps:    [20, -1, 16, 36, -1, 3]
+  Collisions:      [0, 0, 1, 1, 0, 0]
+  DistToGoal:      [0, 3, 0, 0, 2, 0]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-4.0 | total=-4.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 900/4000 (22%) | Reward: 73.40 | Eval: -82.68 +/- 99.79 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0125/26.6268 | Time: 1.14s
-Episode 920/4000 (23%) | Reward: 118.10 | Eval: -88.16 +/- 96.08 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0092/81.6735 | Time: 0.99s
-Episode 940/4000 (24%) | Reward: -1.90 | Eval: -78.94 +/- 101.74 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0126/15.9291 | Time: 1.23s
-Episode 960/4000 (24%) | Reward: 27.90 | Eval: -74.74 +/- 88.89 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0168/21.7731 | Time: 1.16s
-Episode 980/4000 (24%) | Reward: 28.50 | Eval: -34.52 +/- 10.78 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0141/16.1101 | Time: 1.16s
+Episode 900/4000 (22%) | Reward: 46.50 | Eval: -42.74 +/- 3.92 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0120/21.6389 | Time: 1.18s
+Episode 920/4000 (23%) | Reward: 34.10 | Eval: -141.18 +/- 121.11 | SR: 0.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0080/24.1549 | Time: 1.14s
+Episode 940/4000 (24%) | Reward: 24.10 | Eval: -29.76 +/- 8.68 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0111/24.7607 | Time: 1.16s
+Episode 960/4000 (24%) | Reward: -131.30 | Eval: -39.34 +/- 7.09 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0087/64.7146 | Time: 1.17s
+Episode 980/4000 (24%) | Reward: 22.30 | Eval: -31.10 +/- 15.83 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0164/19.6531 | Time: 1.14s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 1000 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 1, 1, 0, 0, 1]
-  ArrivalSteps:    [-1, 22, 16, -1, -1, 22]
-  Collisions:      [0, 0, 0, 0, 0, 0]
-  DistToGoal:      [4, 0, 0, 13, 1, 0]
-  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-6.0 | total=-6.6
+  Arrival:         [1, 0, 1, 0, 1, 0]
+  ArrivalSteps:    [11, -1, 18, -1, 29, -1]
+  Collisions:      [3, 9, 0, 6, 0, 0]
+  DistToGoal:      [0, 4, 0, 3, 0, 2]
+  RewardBreakdown: arrival=0.0 distance=0.3 step=-0.6 collision=-4.0 timeout=-6.0 | total=-10.3
 ──────────────────────────────────────────────────────────────────────
 
-Episode 1000/4000 (25%) | Reward: 30.30 | Eval: -30.68 +/- 17.89 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0121/19.3856 | Time: 1.18s
-Episode 1020/4000 (26%) | Reward: 51.70 | Eval: -30.72 +/- 12.68 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0084/27.8518 | Time: 1.16s
-Episode 1040/4000 (26%) | Reward: -15.10 | Eval: -34.84 +/- 19.18 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0169/15.7323 | Time: 1.17s
-Episode 1060/4000 (26%) | Reward: 45.10 | Eval: -42.12 +/- 4.97 | SR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0123/27.2632 | Time: 1.19s
-Episode 1080/4000 (27%) | Reward: 14.00 | Eval: -67.96 +/- 85.45 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0116/24.4324 | Time: 1.17s
+Episode 1000/4000 (25%) | Reward: -3.30 | Eval: -24.18 +/- 16.69 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0141/22.6660 | Time: 1.16s
+Episode 1020/4000 (26%) | Reward: -43.20 | Eval: -132.38 +/- 200.17 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0082/11.9594 | Time: 1.17s
+Episode 1040/4000 (26%) | Reward: -55.60 | Eval: -80.14 +/- 105.38 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0029/2.8771 | Time: 1.15s
+Episode 1060/4000 (26%) | Reward: -23.80 | Eval: -27.24 +/- 20.59 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0044/14.6618 | Time: 1.16s
+Episode 1080/4000 (27%) | Reward: -52.50 | Eval: -41.64 +/- 9.96 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0028/9.1538 | Time: 1.18s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 1100 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 0, 1, 0, 0, 0]
-  ArrivalSteps:    [-1, -1, 37, -1, -1, -1]
-  Collisions:      [0, 0, 7, 0, 4, 11]
-  DistToGoal:      [3, 5, 0, 2, 2, 3]
+  Arrival:         [0, 0, 0, 0, 1, 0]
+  ArrivalSteps:    [-1, -1, -1, -1, 53, -1]
+  Collisions:      [1, 0, 0, 0, 0, 1]
+  DistToGoal:      [2, 3, 3, 3, 0, 3]
   RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=0.0 timeout=-10.0 | total=-10.9
 ──────────────────────────────────────────────────────────────────────
 
-Episode 1100/4000 (28%) | Reward: -61.00 | Eval: -79.92 +/- 88.85 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0078/10.8470 | Time: 1.20s
-Episode 1120/4000 (28%) | Reward: -186.90 | Eval: -33.74 +/- 11.64 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0178/166.5141 | Time: 1.19s
-Episode 1140/4000 (28%) | Reward: -19.10 | Eval: -27.60 +/- 12.15 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0115/8.9405 | Time: 1.24s
-Episode 1160/4000 (29%) | Reward: -122.20 | Eval: -77.12 +/- 103.41 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0096/99.3291 | Time: 1.17s
-Episode 1180/4000 (30%) | Reward: -19.80 | Eval: -19.66 +/- 15.49 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0051/8.2276 | Time: 1.16s
+Episode 1100/4000 (28%) | Reward: -20.40 | Eval: -36.10 +/- 10.60 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0052/9.2509 | Time: 1.16s
+Episode 1120/4000 (28%) | Reward: 28.80 | Eval: -35.98 +/- 11.86 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0093/22.0489 | Time: 1.21s
+Episode 1140/4000 (28%) | Reward: -10.10 | Eval: -28.00 +/- 15.64 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0123/14.0311 | Time: 1.15s
+Episode 1160/4000 (29%) | Reward: -26.00 | Eval: -79.34 +/- 91.49 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0140/15.3622 | Time: 1.15s
+Episode 1180/4000 (30%) | Reward: -227.60 | Eval: -30.60 +/- 15.45 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0201/154.9818 | Time: 1.18s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 1200 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [1, 1, 0, 0, 0, 1]
-  ArrivalSteps:    [42, 38, -1, -1, -1, 19]
-  Collisions:      [0, 4, 0, 0, 0, 4]
-  DistToGoal:      [0, 0, 3, 3, 2, 0]
-  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=0.0 timeout=-6.0 | total=-6.9
-──────────────────────────────────────────────────────────────────────
-
-Episode 1200/4000 (30%) | Reward: 14.00 | Eval: -27.78 +/- 10.24 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0093/21.7356 | Time: 1.37s
-Episode 1220/4000 (30%) | Reward: 33.30 | Eval: -112.40 +/- 108.21 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0070/34.4116 | Time: 1.19s
-Episode 1240/4000 (31%) | Reward: -34.80 | Eval: -23.88 +/- 17.55 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0065/8.2480 | Time: 1.25s
-Episode 1260/4000 (32%) | Reward: 25.00 | Eval: -31.74 +/- 10.75 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0094/27.4225 | Time: 1.20s
-Episode 1280/4000 (32%) | Reward: -21.70 | Eval: -35.60 +/- 11.26 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0086/16.7476 | Time: 1.18s
-
-──────────────────────────────────────────────────────────────────────
-  [诊断] Episode 1300 — AGV 级详细状态
-──────────────────────────────────────────────────────────────────────
-  Arrival:         [1, 1, 0, 1, 1, 0]
-  ArrivalSteps:    [17, 41, -1, 4, 38, -1]
-  Collisions:      [0, 0, 18, 0, 0, 18]
-  DistToGoal:      [0, 0, 5, 0, 0, 6]
-  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=0.0 timeout=-4.0 | total=-4.9
-──────────────────────────────────────────────────────────────────────
-
-Episode 1300/4000 (32%) | Reward: -20.60 | Eval: -35.30 +/- 10.77 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0105/65.1196 | Time: 1.24s
-Episode 1320/4000 (33%) | Reward: 53.20 | Eval: -24.84 +/- 10.28 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0058/26.9119 | Time: 1.54s
-Episode 1340/4000 (34%) | Reward: -30.10 | Eval: -28.28 +/- 11.81 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0069/15.4436 | Time: 1.27s
-Episode 1360/4000 (34%) | Reward: 51.50 | Eval: -10.18 +/- 20.37 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0097/24.8055 | Time: 1.20s
-Episode 1380/4000 (34%) | Reward: -66.20 | Eval: -34.34 +/- 30.23 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0036/61.8554 | Time: 1.42s
-
-──────────────────────────────────────────────────────────────────────
-  [诊断] Episode 1400 — AGV 级详细状态
-──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 0, 0, 0, 0, 0]
-  ArrivalSteps:    [-1, -1, -1, -1, -1, -1]
-  Collisions:      [9, 0, 0, 16, 9, 16]
-  DistToGoal:      [1, 1, 11, 3, 3, 7]
-  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-12.0 | total=-12.6
-──────────────────────────────────────────────────────────────────────
-
-Episode 1400/4000 (35%) | Reward: -138.40 | Eval: -83.64 +/- 85.53 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0248/53.3580 | Time: 1.20s
-Episode 1420/4000 (36%) | Reward: -23.70 | Eval: -28.08 +/- 12.28 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0116/18.8413 | Time: 1.24s
-Episode 1440/4000 (36%) | Reward: -262.50 | Eval: -74.92 +/- 110.40 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0105/203.7926 | Time: 1.34s
-Episode 1460/4000 (36%) | Reward: 57.60 | Eval: -69.18 +/- 112.33 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0184/31.2887 | Time: 1.19s
-Episode 1480/4000 (37%) | Reward: -5.50 | Eval: -19.22 +/- 11.32 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0068/40.7796 | Time: 1.19s
-
-──────────────────────────────────────────────────────────────────────
-  [诊断] Episode 1500 — AGV 级详细状态
-──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 1, 0, 1, 0, 1]
-  ArrivalSteps:    [-1, 27, -1, 13, -1, 31]
-  Collisions:      [0, 0, 0, 0, 0, 0]
-  DistToGoal:      [4, 0, 2, 0, 4, 0]
-  RewardBreakdown: arrival=0.0 distance=0.3 step=-0.6 collision=0.0 timeout=-6.0 | total=-6.3
-──────────────────────────────────────────────────────────────────────
-
-Episode 1500/4000 (38%) | Reward: 27.60 | Eval: -127.12 +/- 203.48 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0073/18.8236 | Time: 1.22s
-Episode 1520/4000 (38%) | Reward: 25.30 | Eval: -79.06 +/- 96.91 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0141/22.3734 | Time: 1.18s
-Episode 1540/4000 (38%) | Reward: 25.00 | Eval: -76.64 +/- 97.65 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0094/17.7721 | Time: 1.20s
-Episode 1560/4000 (39%) | Reward: 11.60 | Eval: -65.88 +/- 102.40 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0113/15.8950 | Time: 1.20s
-Episode 1580/4000 (40%) | Reward: -27.80 | Eval: -63.86 +/- 114.82 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0068/17.0344 | Time: 1.24s
-
-──────────────────────────────────────────────────────────────────────
-  [诊断] Episode 1600 — AGV 级详细状态
-──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 0, 1, 0, 0, 1]
-  ArrivalSteps:    [-1, -1, 43, -1, -1, 50]
-  Collisions:      [37, 0, 0, 0, 8, 29]
-  DistToGoal:      [2, 2, 0, 5, 2, 0]
-  RewardBreakdown: arrival=0.0 distance=-0.6 step=-0.6 collision=0.0 timeout=-8.0 | total=-9.2
-──────────────────────────────────────────────────────────────────────
-
-Episode 1600/4000 (40%) | Reward: -138.50 | Eval: -15.18 +/- 17.73 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0238/110.3767 | Time: 1.24s
-Episode 1620/4000 (40%) | Reward: -10.10 | Eval: -22.66 +/- 18.23 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0105/8.1229 | Time: 1.30s
-Episode 1640/4000 (41%) | Reward: -60.70 | Eval: -82.62 +/- 89.79 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0040/50.2904 | Time: 1.25s
-Episode 1660/4000 (42%) | Reward: -20.80 | Eval: -79.30 +/- 108.12 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0130/7.7805 | Time: 1.27s
-Episode 1680/4000 (42%) | Reward: -211.20 | Eval: -16.90 +/- 13.44 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0148/204.0975 | Time: 1.25s
-
-──────────────────────────────────────────────────────────────────────
-  [诊断] Episode 1700 — AGV 级详细状态
-──────────────────────────────────────────────────────────────────────
-  Arrival:         [1, 0, 1, 0, 0, 0]
-  ArrivalSteps:    [17, -1, 34, -1, -1, -1]
-  Collisions:      [0, 11, 0, 0, 0, 11]
-  DistToGoal:      [0, 3, 0, 5, 2, 8]
-  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=-4.0 timeout=-8.0 | total=-12.9
-──────────────────────────────────────────────────────────────────────
-
-Episode 1700/4000 (42%) | Reward: -37.20 | Eval: -112.68 +/- 129.63 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0123/26.7029 | Time: 1.23s
-Episode 1720/4000 (43%) | Reward: -17.60 | Eval: -62.04 +/- 101.04 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0043/9.8534 | Time: 1.26s
-Episode 1740/4000 (44%) | Reward: 77.00 | Eval: -33.92 +/- 13.91 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0104/34.4754 | Time: 1.25s
-Episode 1760/4000 (44%) | Reward: 48.90 | Eval: -28.98 +/- 12.19 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0091/22.6840 | Time: 1.19s
-Episode 1780/4000 (44%) | Reward: -15.90 | Eval: -75.26 +/- 97.98 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0031/9.4697 | Time: 1.15s
-
-──────────────────────────────────────────────────────────────────────
-  [诊断] Episode 1800 — AGV 级详细状态
-──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 0, 0, 0, 0, 0]
-  ArrivalSteps:    [-1, -1, -1, -1, -1, -1]
-  Collisions:      [27, 0, 22, 27, 22, 0]
-  DistToGoal:      [3, 2, 4, 4, 16, 1]
-  RewardBreakdown: arrival=0.0 distance=0.3 step=-0.6 collision=-4.0 timeout=-12.0 | total=-16.3
-──────────────────────────────────────────────────────────────────────
-
-Episode 1800/4000 (45%) | Reward: -235.30 | Eval: -20.30 +/- 18.11 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0253/99.7339 | Time: 1.13s
-Episode 1820/4000 (46%) | Reward: 29.30 | Eval: -27.78 +/- 12.16 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0066/23.5489 | Time: 1.13s
-Episode 1840/4000 (46%) | Reward: -17.90 | Eval: -39.46 +/- 12.16 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0033/9.1801 | Time: 1.14s
-Episode 1860/4000 (46%) | Reward: -194.40 | Eval: -89.36 +/- 102.72 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0355/134.3972 | Time: 1.15s
-Episode 1880/4000 (47%) | Reward: 49.50 | Eval: -82.98 +/- 104.90 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0103/26.7868 | Time: 1.15s
-
-──────────────────────────────────────────────────────────────────────
-  [诊断] Episode 1900 — AGV 级详细状态
-──────────────────────────────────────────────────────────────────────
-  Arrival:         [1, 0, 0, 1, 0, 0]
-  ArrivalSteps:    [59, -1, -1, 8, -1, -1]
-  Collisions:      [0, 5, 0, 5, 0, 0]
-  DistToGoal:      [0, 2, 5, 0, 5, 2]
-  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-8.0 | total=-8.6
-──────────────────────────────────────────────────────────────────────
-
-Episode 1900/4000 (48%) | Reward: -16.80 | Eval: -78.56 +/- 104.82 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0074/15.8688 | Time: 1.16s
-Episode 1920/4000 (48%) | Reward: -2.30 | Eval: -58.02 +/- 116.55 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0122/13.9795 | Time: 1.13s
-Episode 1940/4000 (48%) | Reward: 57.80 | Eval: -97.44 +/- 120.11 | SR: 26.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0145/23.1458 | Time: 1.25s
-Episode 1960/4000 (49%) | Reward: -98.90 | Eval: -110.40 +/- 133.19 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0029/126.3710 | Time: 1.22s
-Episode 1980/4000 (50%) | Reward: 38.40 | Eval: -10.06 +/- 15.67 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0095/27.6377 | Time: 1.13s
-
-──────────────────────────────────────────────────────────────────────
-  [诊断] Episode 2000 — AGV 级详细状态
-──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 1, 1, 0, 0, 0]
-  ArrivalSteps:    [-1, 13, 38, -1, -1, -1]
-  Collisions:      [0, 0, 0, 0, 0, 0]
-  DistToGoal:      [2, 0, 0, 5, 3, 2]
-  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-8.0 | total=-8.6
-──────────────────────────────────────────────────────────────────────
-
-Episode 2000/4000 (50%) | Reward: 1.70 | Eval: -62.60 +/- 101.20 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0115/15.3334 | Time: 1.21s
-Episode 2020/4000 (50%) | Reward: 27.00 | Eval: -76.94 +/- 105.12 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0165/11.1760 | Time: 1.17s
-Episode 2040/4000 (51%) | Reward: -247.90 | Eval: -64.32 +/- 78.38 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0056/213.8166 | Time: 1.20s
-Episode 2060/4000 (52%) | Reward: -45.30 | Eval: -115.74 +/- 119.81 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0084/16.1591 | Time: 1.33s
-Episode 2080/4000 (52%) | Reward: -151.00 | Eval: -59.24 +/- 102.21 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0081/130.6005 | Time: 1.13s
-
-──────────────────────────────────────────────────────────────────────
-  [诊断] Episode 2100 — AGV 级详细状态
-──────────────────────────────────────────────────────────────────────
   Arrival:         [1, 1, 1, 1, 1, 1]
-  ArrivalSteps:    [31, 41, 19, 25, 14, 23]
-  Collisions:      [3, 4, 1, 0, 0, 0]
+  ArrivalSteps:    [25, 38, 41, 38, 21, 11]
+  Collisions:      [1, 0, 0, 1, 0, 0]
   DistToGoal:      [0, 0, 0, 0, 0, 0]
   RewardBreakdown: arrival=20.0 distance=0.0 step=-0.6 collision=0.0 timeout=0.0 | total=19.4
 ──────────────────────────────────────────────────────────────────────
 
-Episode 2100/4000 (52%) | Reward: 93.80 | Eval: -56.66 +/- 84.87 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0147/55.9186 | Time: 1.02s
-Episode 2120/4000 (53%) | Reward: -125.60 | Eval: -14.42 +/- 25.50 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0073/56.3135 | Time: 1.15s
-Episode 2140/4000 (54%) | Reward: -241.30 | Eval: -0.30 +/- 11.04 | SR: 30.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0092/181.8623 | Time: 1.16s
-Episode 2160/4000 (54%) | Reward: -211.70 | Eval: -22.78 +/- 19.72 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0084/244.0245 | Time: 1.13s
-Episode 2180/4000 (55%) | Reward: -218.50 | Eval: -13.50 +/- 6.48 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0048/216.8338 | Time: 1.13s
+Episode 1200/4000 (30%) | Reward: 106.40 | Eval: -29.64 +/- 14.88 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0255/45.5063 | Time: 1.04s
+Episode 1220/4000 (30%) | Reward: 32.10 | Eval: -19.10 +/- 15.45 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0057/17.4268 | Time: 1.22s
+Episode 1240/4000 (31%) | Reward: 43.10 | Eval: -12.90 +/- 7.91 | SR: 20.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0093/23.9171 | Time: 1.16s
+Episode 1260/4000 (32%) | Reward: 3.10 | Eval: -131.08 +/- 117.74 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0096/10.3022 | Time: 1.15s
+Episode 1280/4000 (32%) | Reward: 45.90 | Eval: -131.08 +/- 118.03 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0174/23.8432 | Time: 1.15s
+
+──────────────────────────────────────────────────────────────────────
+  [诊断] Episode 1300 — AGV 级详细状态
+──────────────────────────────────────────────────────────────────────
+  Arrival:         [1, 1, 0, 1, 1, 1]
+  ArrivalSteps:    [39, 15, -1, 52, 12, 56]
+  Collisions:      [0, 0, 0, 0, 0, 0]
+  DistToGoal:      [0, 0, 2, 0, 0, 0]
+  RewardBreakdown: arrival=0.0 distance=0.3 step=-0.6 collision=0.0 timeout=-2.0 | total=-2.3
+──────────────────────────────────────────────────────────────────────
+
+Episode 1300/4000 (32%) | Reward: 75.50 | Eval: -28.94 +/- 17.96 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0114/31.4010 | Time: 1.18s
+Episode 1320/4000 (33%) | Reward: 35.00 | Eval: -27.84 +/- 17.49 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0135/26.1567 | Time: 1.17s
+Episode 1340/4000 (34%) | Reward: 18.90 | Eval: -83.66 +/- 105.22 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0125/19.9891 | Time: 1.16s
+Episode 1360/4000 (34%) | Reward: 30.10 | Eval: -116.46 +/- 111.53 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0102/38.4694 | Time: 1.15s
+Episode 1380/4000 (34%) | Reward: -40.90 | Eval: -82.64 +/- 82.07 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0117/17.0710 | Time: 1.29s
+
+──────────────────────────────────────────────────────────────────────
+  [诊断] Episode 1400 — AGV 级详细状态
+──────────────────────────────────────────────────────────────────────
+  Arrival:         [1, 1, 0, 0, 0, 0]
+  ArrivalSteps:    [63, 9, -1, -1, -1, -1]
+  Collisions:      [0, 0, 0, 0, 0, 0]
+  DistToGoal:      [0, 0, 2, 1, 2, 3]
+  RewardBreakdown: arrival=0.0 distance=0.3 step=-0.6 collision=0.0 timeout=-8.0 | total=-8.3
+──────────────────────────────────────────────────────────────────────
+
+Episode 1400/4000 (35%) | Reward: 10.40 | Eval: -89.00 +/- 103.13 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0087/15.6569 | Time: 1.17s
+Episode 1420/4000 (36%) | Reward: -235.30 | Eval: -128.86 +/- 121.88 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0381/279.3074 | Time: 1.15s
+Episode 1440/4000 (36%) | Reward: 29.80 | Eval: -87.44 +/- 97.01 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0132/30.8187 | Time: 1.15s
+Episode 1460/4000 (36%) | Reward: 34.20 | Eval: -33.04 +/- 9.30 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0081/23.3952 | Time: 1.17s
+Episode 1480/4000 (37%) | Reward: -61.00 | Eval: -32.50 +/- 14.60 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0107/21.9321 | Time: 1.16s
+
+──────────────────────────────────────────────────────────────────────
+  [诊断] Episode 1500 — AGV 级详细状态
+──────────────────────────────────────────────────────────────────────
+  Arrival:         [1, 0, 0, 0, 0, 0]
+  ArrivalSteps:    [8, -1, -1, -1, -1, -1]
+  Collisions:      [0, 56, 0, 45, 11, 0]
+  DistToGoal:      [0, 7, 2, 6, 14, 2]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=-4.0 timeout=-10.0 | total=-14.6
+──────────────────────────────────────────────────────────────────────
+
+Episode 1500/4000 (38%) | Reward: -245.80 | Eval: -80.60 +/- 103.01 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0038/212.7926 | Time: 1.19s
+Episode 1520/4000 (38%) | Reward: -8.10 | Eval: -28.82 +/- 17.37 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0135/12.5931 | Time: 1.15s
+Episode 1540/4000 (38%) | Reward: -26.00 | Eval: -68.48 +/- 108.17 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0080/9.9462 | Time: 1.16s
+Episode 1560/4000 (39%) | Reward: 48.90 | Eval: -82.82 +/- 100.25 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0109/23.4625 | Time: 1.18s
+Episode 1580/4000 (40%) | Reward: -27.80 | Eval: -114.74 +/- 108.88 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0132/24.0280 | Time: 1.22s
+
+──────────────────────────────────────────────────────────────────────
+  [诊断] Episode 1600 — AGV 级详细状态
+──────────────────────────────────────────────────────────────────────
+  Arrival:         [0, 1, 1, 1, 0, 1]
+  ArrivalSteps:    [-1, 11, 20, 36, -1, 11]
+  Collisions:      [0, 0, 0, 0, 0, 0]
+  DistToGoal:      [3, 0, 0, 0, 2, 0]
+  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=0.0 timeout=-4.0 | total=-4.9
+──────────────────────────────────────────────────────────────────────
+
+Episode 1600/4000 (40%) | Reward: 54.10 | Eval: -167.50 +/- 129.19 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0111/21.1171 | Time: 1.16s
+Episode 1620/4000 (40%) | Reward: -60.20 | Eval: -177.38 +/- 116.45 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0094/23.3740 | Time: 1.15s
+Episode 1640/4000 (41%) | Reward: 57.70 | Eval: -122.02 +/- 132.78 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0149/22.2389 | Time: 1.14s
+Episode 1660/4000 (42%) | Reward: 24.70 | Eval: -91.18 +/- 97.65 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0110/19.7600 | Time: 1.15s
+Episode 1680/4000 (42%) | Reward: 46.30 | Eval: -79.20 +/- 83.38 | SR: 6.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0089/21.2985 | Time: 1.15s
+
+──────────────────────────────────────────────────────────────────────
+  [诊断] Episode 1700 — AGV 级详细状态
+──────────────────────────────────────────────────────────────────────
+  Arrival:         [1, 1, 1, 1, 0, 0]
+  ArrivalSteps:    [15, 2, 26, 19, -1, -1]
+  Collisions:      [0, 0, 1, 0, 0, 1]
+  DistToGoal:      [0, 0, 0, 0, 2, 8]
+  RewardBreakdown: arrival=0.0 distance=0.3 step=-0.6 collision=0.0 timeout=-4.0 | total=-4.3
+──────────────────────────────────────────────────────────────────────
+
+Episode 1700/4000 (42%) | Reward: 48.30 | Eval: -118.78 +/- 120.72 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0148/19.3000 | Time: 1.15s
+Episode 1720/4000 (43%) | Reward: 26.10 | Eval: -75.12 +/- 87.64 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0113/15.1394 | Time: 1.17s
+Episode 1740/4000 (44%) | Reward: 72.70 | Eval: -27.42 +/- 9.29 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0112/26.1980 | Time: 1.14s
+Episode 1760/4000 (44%) | Reward: 3.40 | Eval: -25.96 +/- 8.35 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0149/15.7931 | Time: 1.15s
+Episode 1780/4000 (44%) | Reward: 31.10 | Eval: -21.46 +/- 7.70 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0085/20.8965 | Time: 1.14s
+
+──────────────────────────────────────────────────────────────────────
+  [诊断] Episode 1800 — AGV 级详细状态
+──────────────────────────────────────────────────────────────────────
+  Arrival:         [1, 0, 1, 0, 0, 0]
+  ArrivalSteps:    [35, -1, 15, -1, -1, -1]
+  Collisions:      [7, 7, 0, 14, 0, 14]
+  DistToGoal:      [0, 2, 0, 3, 2, 2]
+  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=0.0 timeout=-8.0 | total=-8.9
+──────────────────────────────────────────────────────────────────────
+
+Episode 1800/4000 (45%) | Reward: -73.60 | Eval: -73.86 +/- 105.40 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0166/41.5243 | Time: 1.14s
+Episode 1820/4000 (46%) | Reward: 50.40 | Eval: -65.78 +/- 109.35 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0118/28.8609 | Time: 1.20s
+Episode 1840/4000 (46%) | Reward: 51.40 | Eval: -65.30 +/- 109.32 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0072/20.8719 | Time: 1.21s
+Episode 1860/4000 (46%) | Reward: 97.10 | Eval: -56.22 +/- 113.44 | SR: 23.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0102/34.8326 | Time: 1.16s
+Episode 1880/4000 (47%) | Reward: -5.90 | Eval: 1.90 +/- 19.07 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0114/19.1963 | Time: 1.18s
+
+──────────────────────────────────────────────────────────────────────
+  [诊断] Episode 1900 — AGV 级详细状态
+──────────────────────────────────────────────────────────────────────
+  Arrival:         [0, 1, 0, 1, 1, 0]
+  ArrivalSteps:    [-1, 20, -1, 16, 20, -1]
+  Collisions:      [0, 1, 5, 4, 1, 1]
+  DistToGoal:      [2, 0, 2, 0, 0, 2]
+  RewardBreakdown: arrival=0.0 distance=-0.6 step=-0.6 collision=0.0 timeout=-6.0 | total=-7.2
+──────────────────────────────────────────────────────────────────────
+
+Episode 1900/4000 (48%) | Reward: 3.00 | Eval: -17.60 +/- 15.72 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0158/15.7709 | Time: 1.21s
+Episode 1920/4000 (48%) | Reward: -189.00 | Eval: -72.00 +/- 107.50 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0067/195.0794 | Time: 1.18s
+Episode 1940/4000 (48%) | Reward: 32.60 | Eval: -183.88 +/- 114.95 | SR: 3.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0123/29.7377 | Time: 1.17s
+Episode 1960/4000 (49%) | Reward: -200.90 | Eval: -18.14 +/- 14.50 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0141/215.2563 | Time: 1.16s
+Episode 1980/4000 (50%) | Reward: -24.70 | Eval: -170.46 +/- 111.24 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0117/11.0787 | Time: 1.19s
+
+──────────────────────────────────────────────────────────────────────
+  [诊断] Episode 2000 — AGV 级详细状态
+──────────────────────────────────────────────────────────────────────
+  Arrival:         [1, 1, 1, 1, 1, 0]
+  ArrivalSteps:    [12, 46, 35, 4, 53, -1]
+  Collisions:      [3, 3, 0, 2, 3, 1]
+  DistToGoal:      [0, 0, 0, 0, 0, 2]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-2.0 | total=-2.6
+──────────────────────────────────────────────────────────────────────
+
+Episode 2000/4000 (50%) | Reward: 44.60 | Eval: -121.58 +/- 113.88 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0099/27.3002 | Time: 1.22s
+Episode 2020/4000 (50%) | Reward: 24.60 | Eval: -168.28 +/- 129.23 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0095/16.0016 | Time: 1.19s
+Episode 2040/4000 (51%) | Reward: -201.50 | Eval: -21.82 +/- 10.17 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0066/250.2596 | Time: 1.18s
+Episode 2060/4000 (52%) | Reward: 28.80 | Eval: -58.12 +/- 94.79 | SR: 20.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0107/17.5953 | Time: 1.17s
+Episode 2080/4000 (52%) | Reward: 57.70 | Eval: -54.66 +/- 109.22 | SR: 26.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0130/22.8582 | Time: 1.17s
+
+──────────────────────────────────────────────────────────────────────
+  [诊断] Episode 2100 — AGV 级详细状态
+──────────────────────────────────────────────────────────────────────
+  Arrival:         [0, 1, 1, 1, 0, 1]
+  ArrivalSteps:    [-1, 3, 8, 37, -1, 28]
+  Collisions:      [0, 0, 0, 0, 0, 0]
+  DistToGoal:      [2, 0, 0, 0, 2, 0]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-4.0 | total=-4.6
+──────────────────────────────────────────────────────────────────────
+
+Episode 2100/4000 (52%) | Reward: 50.80 | Eval: -54.60 +/- 105.33 | SR: 26.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0074/22.6190 | Time: 1.22s
+Episode 2120/4000 (53%) | Reward: 28.40 | Eval: -120.90 +/- 136.17 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0095/14.2999 | Time: 1.22s
+Episode 2140/4000 (54%) | Reward: -13.10 | Eval: -18.10 +/- 16.30 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0029/6.3763 | Time: 1.17s
+Episode 2160/4000 (54%) | Reward: -250.00 | Eval: -11.52 +/- 18.86 | SR: 20.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0060/256.5956 | Time: 1.20s
+Episode 2180/4000 (55%) | Reward: -40.60 | Eval: -61.78 +/- 112.98 | SR: 20.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0041/3.8373 | Time: 1.17s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 2200 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 0, 0, 1, 0, 1]
-  ArrivalSteps:    [-1, -1, -1, 13, -1, 43]
-  Collisions:      [0, 0, 0, 0, 0, 0]
-  DistToGoal:      [9, 3, 2, 0, 3, 0]
-  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-8.0 | total=-8.6
+  Arrival:         [1, 1, 0, 0, 0, 0]
+  ArrivalSteps:    [35, 13, -1, -1, -1, -1]
+  Collisions:      [5, 0, 44, 0, 3, 42]
+  DistToGoal:      [0, 0, 9, 4, 3, 6]
+  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=-4.0 timeout=-8.0 | total=-12.9
 ──────────────────────────────────────────────────────────────────────
 
-Episode 2200/4000 (55%) | Reward: 6.20 | Eval: -16.64 +/- 10.20 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0071/14.6656 | Time: 1.15s
-Episode 2220/4000 (56%) | Reward: 52.50 | Eval: -61.40 +/- 105.11 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: 0.0004/27.5183 | Time: 1.13s
-Episode 2240/4000 (56%) | Reward: -13.70 | Eval: -78.76 +/- 107.38 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0026/8.5788 | Time: 1.11s
-Episode 2260/4000 (56%) | Reward: -9.60 | Eval: -51.40 +/- 109.84 | SR: 30.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0125/17.8685 | Time: 1.13s
-Episode 2280/4000 (57%) | Reward: -246.90 | Eval: -34.78 +/- 12.59 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0214/224.9067 | Time: 1.14s
+Episode 2200/4000 (55%) | Reward: -183.30 | Eval: 1.06 +/- 28.82 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0031/159.5147 | Time: 1.20s
+Episode 2220/4000 (56%) | Reward: 120.30 | Eval: -2.44 +/- 15.11 | SR: 26.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: 0.0403/46.1331 | Time: 1.00s
+Episode 2240/4000 (56%) | Reward: -10.20 | Eval: -17.36 +/- 18.06 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0108/15.9729 | Time: 1.16s
+Episode 2260/4000 (56%) | Reward: 90.20 | Eval: -15.32 +/- 13.46 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0417/59.9534 | Time: 1.08s
+Episode 2280/4000 (57%) | Reward: 25.00 | Eval: -69.90 +/- 96.50 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0109/18.1356 | Time: 1.24s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 2300 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 1, 0, 0, 1, 0]
-  ArrivalSteps:    [-1, 10, -1, -1, 11, -1]
-  Collisions:      [1, 0, 0, 0, 0, 1]
-  DistToGoal:      [2, 0, 5, 10, 0, 3]
-  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-8.0 | total=-8.6
+  Arrival:         [1, 0, 1, 0, 1, 0]
+  ArrivalSteps:    [16, -1, 7, -1, 15, -1]
+  Collisions:      [1, 43, 1, 0, 0, 43]
+  DistToGoal:      [0, 2, 0, 2, 0, 9]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=-4.0 timeout=-6.0 | total=-10.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 2300/4000 (57%) | Reward: 1.90 | Eval: -69.54 +/- 113.62 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0096/11.6294 | Time: 1.13s
-Episode 2320/4000 (58%) | Reward: -12.10 | Eval: -55.46 +/- 123.94 | SR: 26.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0103/24.9062 | Time: 1.13s
-Episode 2340/4000 (58%) | Reward: -188.10 | Eval: -70.06 +/- 93.94 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0088/195.3958 | Time: 1.13s
-Episode 2360/4000 (59%) | Reward: 4.30 | Eval: -24.88 +/- 18.27 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0059/10.2242 | Time: 1.14s
-Episode 2380/4000 (60%) | Reward: 7.70 | Eval: -14.82 +/- 10.89 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0125/13.3355 | Time: 1.13s
+Episode 2300/4000 (57%) | Reward: -146.30 | Eval: -14.42 +/- 24.79 | SR: 20.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0098/144.1912 | Time: 1.19s
+Episode 2320/4000 (58%) | Reward: 54.70 | Eval: -13.32 +/- 24.71 | SR: 20.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0113/16.4738 | Time: 1.19s
+Episode 2340/4000 (58%) | Reward: 125.30 | Eval: -25.20 +/- 20.25 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0092/45.6244 | Time: 1.01s
+Episode 2360/4000 (59%) | Reward: -188.80 | Eval: -17.86 +/- 15.33 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0052/233.9364 | Time: 1.17s
+Episode 2380/4000 (60%) | Reward: -199.30 | Eval: 6.40 +/- 25.15 | SR: 33.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0088/264.8419 | Time: 1.18s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 2400 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [1, 0, 0, 0, 1, 0]
-  ArrivalSteps:    [17, -1, -1, -1, 22, -1]
-  Collisions:      [0, 0, 0, 0, 0, 0]
-  DistToGoal:      [0, 3, 2, 2, 0, 2]
-  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-8.0 | total=-8.6
+  Arrival:         [1, 1, 0, 0, 1, 1]
+  ArrivalSteps:    [34, 48, -1, -1, 7, 44]
+  Collisions:      [0, 0, 1, 1, 0, 0]
+  DistToGoal:      [0, 0, 7, 3, 0, 0]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-4.0 | total=-4.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 2400/4000 (60%) | Reward: 8.00 | Eval: -59.14 +/- 92.05 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0084/13.6813 | Time: 1.13s
-Episode 2420/4000 (60%) | Reward: -232.50 | Eval: -24.22 +/- 19.52 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0080/232.1271 | Time: 1.15s
-Episode 2440/4000 (61%) | Reward: -14.90 | Eval: -15.50 +/- 28.53 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0161/9.1726 | Time: 1.13s
-Episode 2460/4000 (62%) | Reward: 58.30 | Eval: -48.50 +/- 106.03 | SR: 26.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0082/20.7422 | Time: 1.14s
-Episode 2480/4000 (62%) | Reward: 7.40 | Eval: -21.70 +/- 27.09 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0056/9.3121 | Time: 1.16s
+Episode 2400/4000 (60%) | Reward: 47.10 | Eval: -8.30 +/- 27.03 | SR: 23.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0044/25.5847 | Time: 1.17s
+Episode 2420/4000 (60%) | Reward: -275.80 | Eval: -75.78 +/- 86.92 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0048/202.2956 | Time: 1.19s
+Episode 2440/4000 (61%) | Reward: 20.30 | Eval: -74.64 +/- 87.57 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0132/32.0313 | Time: 1.18s
+Episode 2460/4000 (62%) | Reward: 81.20 | Eval: -7.76 +/- 26.30 | SR: 23.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0078/21.0801 | Time: 1.17s
+Episode 2480/4000 (62%) | Reward: 74.30 | Eval: -58.34 +/- 95.73 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0036/25.2323 | Time: 1.20s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 2500 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [1, 0, 1, 1, 0, 0]
-  ArrivalSteps:    [51, -1, 23, 64, -1, -1]
-  Collisions:      [22, 0, 0, 0, 22, 0]
-  DistToGoal:      [0, 2, 0, 0, 3, 2]
-  RewardBreakdown: arrival=20.0 distance=0.0 step=-0.6 collision=0.0 timeout=-6.0 | total=13.4
+  Arrival:         [1, 0, 0, 1, 1, 0]
+  ArrivalSteps:    [5, -1, -1, 18, 27, -1]
+  Collisions:      [0, 49, 49, 0, 1, 1]
+  DistToGoal:      [0, 7, 5, 0, 0, 3]
+  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=-4.0 timeout=-6.0 | total=-10.9
 ──────────────────────────────────────────────────────────────────────
 
-Episode 2500/4000 (62%) | Reward: -55.90 | Eval: -22.52 +/- 25.20 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0116/65.0307 | Time: 1.17s
-Episode 2520/4000 (63%) | Reward: 5.30 | Eval: -55.02 +/- 35.99 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0212/12.6592 | Time: 1.24s
-Episode 2540/4000 (64%) | Reward: 74.60 | Eval: 2.94 +/- 21.84 | SR: 33.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0100/30.6877 | Time: 1.13s
-Episode 2560/4000 (64%) | Reward: -40.90 | Eval: -65.12 +/- 98.20 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0078/33.7913 | Time: 1.13s
-Episode 2580/4000 (64%) | Reward: 36.90 | Eval: -113.48 +/- 113.59 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0067/19.6461 | Time: 1.14s
+Episode 2500/4000 (62%) | Reward: -170.30 | Eval: -40.56 +/- 104.72 | SR: 33.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0090/194.7546 | Time: 1.18s
+Episode 2520/4000 (63%) | Reward: 19.90 | Eval: -61.00 +/- 91.32 | SR: 20.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0171/21.3573 | Time: 1.16s
+Episode 2540/4000 (64%) | Reward: 8.30 | Eval: -68.86 +/- 98.90 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0132/14.1815 | Time: 1.14s
+Episode 2560/4000 (64%) | Reward: -0.80 | Eval: -17.88 +/- 14.44 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0052/12.9326 | Time: 1.13s
+Episode 2580/4000 (64%) | Reward: 112.00 | Eval: -35.54 +/- 70.59 | SR: 26.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0149/39.9942 | Time: 1.01s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 2600 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [1, 1, 1, 1, 0, 1]
-  ArrivalSteps:    [59, 16, 58, 22, -1, 8]
-  Collisions:      [3, 0, 24, 0, 21, 0]
-  DistToGoal:      [0, 0, 0, 0, 4, 0]
-  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=0.0 timeout=-2.0 | total=-2.9
+  Arrival:         [1, 0, 1, 1, 1, 0]
+  ArrivalSteps:    [16, -1, 21, 17, 10, -1]
+  Collisions:      [0, 33, 0, 0, 0, 33]
+  DistToGoal:      [0, 4, 0, 0, 0, 2]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=-4.0 timeout=-4.0 | total=-8.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 2600/4000 (65%) | Reward: -22.30 | Eval: -53.96 +/- 106.27 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0192/90.3254 | Time: 1.16s
-Episode 2620/4000 (66%) | Reward: 15.20 | Eval: -19.30 +/- 23.24 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0050/22.7958 | Time: 1.23s
-Episode 2640/4000 (66%) | Reward: 78.50 | Eval: -66.68 +/- 100.33 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0121/30.8275 | Time: 1.25s
-Episode 2660/4000 (66%) | Reward: -27.70 | Eval: -21.28 +/- 19.37 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0159/18.0197 | Time: 1.21s
-Episode 2680/4000 (67%) | Reward: 33.60 | Eval: -21.56 +/- 27.86 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0085/22.5992 | Time: 1.18s
+Episode 2600/4000 (65%) | Reward: -81.50 | Eval: -3.52 +/- 20.17 | SR: 26.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0094/114.8244 | Time: 1.14s
+Episode 2620/4000 (66%) | Reward: -227.20 | Eval: -107.52 +/- 119.55 | SR: 20.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0153/211.4590 | Time: 1.13s
+Episode 2640/4000 (66%) | Reward: 97.20 | Eval: -47.14 +/- 108.35 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0059/66.2511 | Time: 0.99s
+Episode 2660/4000 (66%) | Reward: 48.30 | Eval: -41.44 +/- 98.05 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0104/19.3263 | Time: 1.14s
+Episode 2680/4000 (67%) | Reward: -23.70 | Eval: 1.32 +/- 19.60 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0069/6.0704 | Time: 1.14s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 2700 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 1, 1, 0, 0, 1]
-  ArrivalSteps:    [-1, 11, 19, -1, -1, 40]
-  Collisions:      [0, 3, 1, 4, 0, 0]
-  DistToGoal:      [3, 0, 0, 2, 2, 0]
-  RewardBreakdown: arrival=0.0 distance=-0.6 step=-0.6 collision=0.0 timeout=-6.0 | total=-7.2
+  Arrival:         [1, 0, 1, 1, 0, 0]
+  ArrivalSteps:    [5, -1, 14, 12, -1, -1]
+  Collisions:      [0, 0, 0, 0, 0, 0]
+  DistToGoal:      [0, 5, 0, 0, 3, 2]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-6.0 | total=-6.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 2700/4000 (68%) | Reward: 12.50 | Eval: -24.04 +/- 19.47 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0117/21.1761 | Time: 1.16s
-Episode 2720/4000 (68%) | Reward: -216.70 | Eval: -41.12 +/- 101.65 | SR: 33.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0070/246.1638 | Time: 1.17s
-Episode 2740/4000 (68%) | Reward: 4.70 | Eval: -105.86 +/- 118.77 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0099/15.3669 | Time: 1.15s
-Episode 2760/4000 (69%) | Reward: -39.20 | Eval: -66.50 +/- 102.86 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0099/12.5192 | Time: 1.14s
-Episode 2780/4000 (70%) | Reward: 13.80 | Eval: -100.82 +/- 131.01 | SR: 26.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0130/16.5301 | Time: 1.18s
+Episode 2700/4000 (68%) | Reward: 26.70 | Eval: -22.48 +/- 27.62 | SR: 13.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0064/15.5375 | Time: 1.18s
+Episode 2720/4000 (68%) | Reward: 58.30 | Eval: -7.72 +/- 19.41 | SR: 26.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0157/20.0543 | Time: 1.18s
+Episode 2740/4000 (68%) | Reward: 20.50 | Eval: -125.30 +/- 122.45 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0032/12.6296 | Time: 1.16s
+Episode 2760/4000 (69%) | Reward: -225.20 | Eval: -122.66 +/- 121.61 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0144/222.7114 | Time: 1.17s
+Episode 2780/4000 (70%) | Reward: -168.30 | Eval: -179.04 +/- 109.66 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0253/138.2610 | Time: 1.16s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 2800 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 1, 0, 0, 0, 1]
-  ArrivalSteps:    [-1, 53, -1, -1, -1, 39]
-  Collisions:      [0, 21, 60, 60, 2, 19]
-  DistToGoal:      [2, 0, 7, 12, 5, 0]
-  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=-4.0 timeout=-8.0 | total=-12.6
+  Arrival:         [0, 1, 0, 0, 1, 0]
+  ArrivalSteps:    [-1, 53, -1, -1, 27, -1]
+  Collisions:      [0, 9, 56, 56, 0, 9]
+  DistToGoal:      [2, 0, 7, 12, 0, 3]
+  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=-4.0 timeout=-8.0 | total=-12.9
 ──────────────────────────────────────────────────────────────────────
 
-Episode 2800/4000 (70%) | Reward: -316.00 | Eval: -64.74 +/- 115.75 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0172/284.6617 | Time: 1.17s
-Episode 2820/4000 (70%) | Reward: -66.10 | Eval: -91.16 +/- 102.43 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0068/6.5461 | Time: 1.16s
-Episode 2840/4000 (71%) | Reward: 54.00 | Eval: -164.58 +/- 121.17 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0124/26.8482 | Time: 1.15s
-Episode 2860/4000 (72%) | Reward: -14.40 | Eval: -29.16 +/- 12.92 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0042/9.8435 | Time: 1.15s
-Episode 2880/4000 (72%) | Reward: 55.00 | Eval: -75.98 +/- 97.63 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0069/21.9215 | Time: 1.15s
+Episode 2800/4000 (70%) | Reward: -251.40 | Eval: -171.18 +/- 115.80 | SR: 10.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0034/223.4483 | Time: 1.27s
+Episode 2820/4000 (70%) | Reward: -205.90 | Eval: -163.60 +/- 105.61 | SR: 20.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0065/144.5119 | Time: 1.19s
+Episode 2840/4000 (71%) | Reward: -202.70 | Eval: -111.70 +/- 120.87 | SR: 23.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0135/138.5496 | Time: 1.18s
+Episode 2860/4000 (72%) | Reward: -18.40 | Eval: -173.66 +/- 110.42 | SR: 20.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0056/31.2028 | Time: 1.17s
+Episode 2880/4000 (72%) | Reward: 51.00 | Eval: -109.74 +/- 126.90 | SR: 23.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0080/18.8713 | Time: 1.16s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 2900 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 0, 1, 1, 0, 0]
-  ArrivalSteps:    [-1, -1, 64, 55, -1, -1]
-  Collisions:      [1, 0, 0, 1, 0, 0]
-  DistToGoal:      [3, 2, 0, 0, 2, 1]
-  RewardBreakdown: arrival=20.0 distance=0.6 step=-0.6 collision=0.0 timeout=-8.0 | total=12.0
+  Arrival:         [0, 1, 1, 1, 1, 0]
+  ArrivalSteps:    [-1, 31, 23, 22, 8, -1]
+  Collisions:      [0, 0, 0, 0, 2, 2]
+  DistToGoal:      [2, 0, 0, 0, 0, 3]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-4.0 | total=-4.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 2900/4000 (72%) | Reward: 2.80 | Eval: -114.46 +/- 117.03 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0122/10.7191 | Time: 1.27s
-Episode 2920/4000 (73%) | Reward: 76.70 | Eval: -73.70 +/- 99.79 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0094/24.4315 | Time: 1.20s
-Episode 2940/4000 (74%) | Reward: 17.30 | Eval: -75.36 +/- 97.80 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0000/14.9383 | Time: 1.16s
-Episode 2960/4000 (74%) | Reward: -207.40 | Eval: -27.74 +/- 29.77 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0053/184.9067 | Time: 1.13s
-Episode 2980/4000 (74%) | Reward: 12.40 | Eval: -153.76 +/- 121.47 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0074/15.3938 | Time: 1.15s
+Episode 2900/4000 (72%) | Reward: 42.50 | Eval: -67.00 +/- 102.06 | SR: 20.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0122/19.7063 | Time: 1.28s
+Episode 2920/4000 (73%) | Reward: 10.40 | Eval: 2.16 +/- 30.77 | SR: 33.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0090/10.2089 | Time: 1.18s
+Episode 2940/4000 (74%) | Reward: -204.90 | Eval: 10.22 +/- 18.45 | SR: 36.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0081/298.9306 | Time: 1.19s
+Episode 2960/4000 (74%) | Reward: 78.50 | Eval: -47.96 +/- 108.70 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0071/25.6569 | Time: 1.18s
+Episode 2980/4000 (74%) | Reward: 61.00 | Eval: -155.84 +/- 114.49 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0091/16.9557 | Time: 1.18s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 3000 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [1, 1, 0, 1, 0, 1]
-  ArrivalSteps:    [9, 18, -1, 5, -1, 50]
-  Collisions:      [2, 0, 2, 0, 0, 0]
-  DistToGoal:      [0, 0, 3, 0, 2, 0]
-  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=0.0 timeout=-4.0 | total=-4.9
+  Arrival:         [1, 0, 0, 1, 1, 0]
+  ArrivalSteps:    [8, -1, -1, 6, 11, -1]
+  Collisions:      [0, 0, 0, 0, 0, 0]
+  DistToGoal:      [0, 6, 2, 0, 0, 2]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-6.0 | total=-6.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 3000/4000 (75%) | Reward: 44.90 | Eval: -154.24 +/- 110.54 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0113/22.6622 | Time: 1.15s
-Episode 3020/4000 (76%) | Reward: -244.20 | Eval: -64.02 +/- 92.45 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0087/236.8288 | Time: 1.16s
-Episode 3040/4000 (76%) | Reward: -272.60 | Eval: -50.80 +/- 98.16 | SR: 30.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0200/213.7166 | Time: 1.17s
-Episode 3060/4000 (76%) | Reward: -196.50 | Eval: -151.96 +/- 94.33 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0265/190.7443 | Time: 1.15s
-Episode 3080/4000 (77%) | Reward: 2.20 | Eval: -92.26 +/- 99.91 | SR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0067/12.7127 | Time: 1.15s
+Episode 3000/4000 (75%) | Reward: 29.40 | Eval: -53.10 +/- 107.84 | SR: 26.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0083/12.4144 | Time: 1.14s
+Episode 3020/4000 (76%) | Reward: -263.20 | Eval: 0.52 +/- 28.69 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0142/171.7519 | Time: 1.14s
+Episode 3040/4000 (76%) | Reward: -113.10 | Eval: 1.66 +/- 19.14 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0126/73.5419 | Time: 1.14s
+Episode 3060/4000 (76%) | Reward: 19.30 | Eval: 7.28 +/- 14.26 | SR: 33.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0060/15.1136 | Time: 1.17s
+Episode 3080/4000 (77%) | Reward: -238.60 | Eval: -96.20 +/- 125.67 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0047/210.7678 | Time: 1.14s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 3100 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 1, 1, 1, 0, 0]
-  ArrivalSteps:    [-1, 33, 15, 13, -1, -1]
-  Collisions:      [1, 1, 0, 0, 0, 0]
-  DistToGoal:      [2, 0, 0, 0, 4, 3]
-  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=0.0 timeout=-6.0 | total=-6.9
+  Arrival:         [0, 0, 0, 1, 0, 0]
+  ArrivalSteps:    [-1, -1, -1, 14, -1, -1]
+  Collisions:      [55, 58, 0, 1, 1, 3]
+  DistToGoal:      [8, 8, 2, 0, 4, 2]
+  RewardBreakdown: arrival=0.0 distance=0.3 step=-0.6 collision=-4.0 timeout=-10.0 | total=-14.3
 ──────────────────────────────────────────────────────────────────────
 
-Episode 3100/4000 (78%) | Reward: 29.00 | Eval: -64.30 +/- 104.00 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0144/17.8224 | Time: 1.16s
-Episode 3120/4000 (78%) | Reward: -56.10 | Eval: -72.38 +/- 109.36 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0222/89.1644 | Time: 1.15s
-Episode 3140/4000 (78%) | Reward: -13.40 | Eval: -77.88 +/- 85.00 | SR: 10.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0097/11.3751 | Time: 1.80s
-Episode 3160/4000 (79%) | Reward: 44.30 | Eval: -64.50 +/- 104.21 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0091/20.4177 | Time: 1.77s
-Episode 3180/4000 (80%) | Reward: -243.00 | Eval: -74.82 +/- 98.29 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0055/243.9710 | Time: 1.20s
+Episode 3100/4000 (78%) | Reward: -250.90 | Eval: -53.08 +/- 93.53 | SR: 26.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0077/213.2705 | Time: 1.13s
+Episode 3120/4000 (78%) | Reward: 43.90 | Eval: -48.60 +/- 107.81 | SR: 26.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0083/25.1511 | Time: 1.19s
+Episode 3140/4000 (78%) | Reward: -211.10 | Eval: -107.02 +/- 128.61 | SR: 23.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0050/223.2070 | Time: 1.15s
+Episode 3160/4000 (79%) | Reward: 44.00 | Eval: -4.16 +/- 17.06 | SR: 26.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0080/16.2788 | Time: 1.13s
+Episode 3180/4000 (80%) | Reward: -21.30 | Eval: -112.06 +/- 112.35 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0054/24.3384 | Time: 1.15s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 3200 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [1, 1, 0, 0, 1, 1]
-  ArrivalSteps:    [21, 16, -1, -1, 18, 3]
-  Collisions:      [1, 1, 0, 0, 0, 0]
-  DistToGoal:      [0, 0, 3, 8, 0, 0]
-  RewardBreakdown: arrival=0.0 distance=0.3 step=-0.6 collision=0.0 timeout=-4.0 | total=-4.3
+  Arrival:         [1, 0, 1, 1, 0, 0]
+  ArrivalSteps:    [17, -1, 6, 16, -1, -1]
+  Collisions:      [0, 0, 0, 0, 0, 0]
+  DistToGoal:      [0, 2, 0, 0, 2, 2]
+  RewardBreakdown: arrival=0.0 distance=0.3 step=-0.6 collision=0.0 timeout=-6.0 | total=-6.3
 ──────────────────────────────────────────────────────────────────────
 
-Episode 3200/4000 (80%) | Reward: 45.60 | Eval: -170.78 +/- 124.65 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0106/18.7581 | Time: 1.22s
-Episode 3220/4000 (80%) | Reward: 2.30 | Eval: -62.66 +/- 101.87 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0046/7.5205 | Time: 1.16s
-Episode 3240/4000 (81%) | Reward: 47.50 | Eval: -123.58 +/- 117.43 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0115/19.4576 | Time: 1.31s
-Episode 3260/4000 (82%) | Reward: 38.70 | Eval: -104.70 +/- 114.77 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0086/18.7085 | Time: 1.17s
-Episode 3280/4000 (82%) | Reward: -209.10 | Eval: -64.78 +/- 105.08 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0065/265.0479 | Time: 1.21s
+Episode 3200/4000 (80%) | Reward: 29.40 | Eval: -58.92 +/- 93.01 | SR: 20.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0155/15.2036 | Time: 1.14s
+Episode 3220/4000 (80%) | Reward: 23.50 | Eval: -54.08 +/- 82.09 | SR: 23.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0072/24.3677 | Time: 1.17s
+Episode 3240/4000 (81%) | Reward: -1.40 | Eval: -97.02 +/- 182.07 | SR: 26.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0033/11.3392 | Time: 1.16s
+Episode 3260/4000 (82%) | Reward: -214.40 | Eval: -93.48 +/- 124.72 | SR: 26.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0039/220.1444 | Time: 1.18s
+Episode 3280/4000 (82%) | Reward: 32.70 | Eval: -45.52 +/- 107.83 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0028/19.8980 | Time: 1.18s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 3300 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [1, 0, 1, 1, 1, 1]
-  ArrivalSteps:    [16, -1, 16, 16, 6, 20]
-  Collisions:      [5, 4, 9, 0, 0, 0]
-  DistToGoal:      [0, 2, 0, 0, 0, 0]
-  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=0.0 timeout=-2.0 | total=-2.9
+  Arrival:         [0, 0, 0, 0, 1, 0]
+  ArrivalSteps:    [-1, -1, -1, -1, 6, -1]
+  Collisions:      [7, 57, 64, 19, 0, 19]
+  DistToGoal:      [10, 9, 9, 13, 0, 7]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=-4.0 timeout=-10.0 | total=-14.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 3300/4000 (82%) | Reward: 40.40 | Eval: -152.98 +/- 136.05 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0095/21.8095 | Time: 1.19s
-Episode 3320/4000 (83%) | Reward: 68.60 | Eval: -75.54 +/- 97.47 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0071/25.5951 | Time: 1.27s
-Episode 3340/4000 (84%) | Reward: 30.00 | Eval: -173.40 +/- 108.38 | SR: 3.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0076/23.4425 | Time: 1.27s
-Episode 3360/4000 (84%) | Reward: 3.50 | Eval: -65.08 +/- 102.98 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0019/6.1879 | Time: 1.25s
-Episode 3380/4000 (84%) | Reward: 52.90 | Eval: -114.22 +/- 115.91 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0148/23.6537 | Time: 1.24s
+Episode 3300/4000 (82%) | Reward: -356.50 | Eval: -3.98 +/- 12.37 | SR: 26.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0054/236.5017 | Time: 1.15s
+Episode 3320/4000 (83%) | Reward: 19.70 | Eval: 5.42 +/- 21.61 | SR: 33.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0091/14.9641 | Time: 1.19s
+Episode 3340/4000 (84%) | Reward: 69.10 | Eval: -8.98 +/- 18.72 | SR: 26.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0025/26.4212 | Time: 1.19s
+Episode 3360/4000 (84%) | Reward: 106.70 | Eval: -66.56 +/- 85.57 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0139/42.7306 | Time: 1.05s
+Episode 3380/4000 (84%) | Reward: 30.90 | Eval: -137.78 +/- 103.68 | SR: 16.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0156/18.7262 | Time: 1.17s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 3400 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
   Arrival:         [1, 1, 1, 0, 0, 1]
-  ArrivalSteps:    [42, 14, 5, -1, -1, 2]
+  ArrivalSteps:    [6, 14, 7, -1, -1, 14]
   Collisions:      [0, 0, 0, 0, 0, 0]
-  DistToGoal:      [0, 0, 0, 2, 2, 0]
+  DistToGoal:      [0, 0, 0, 12, 2, 0]
   RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-4.0 | total=-4.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 3400/4000 (85%) | Reward: 46.30 | Eval: -64.06 +/- 115.40 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0081/17.6495 | Time: 1.35s
-Episode 3420/4000 (86%) | Reward: 8.00 | Eval: -59.44 +/- 105.31 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0130/12.0446 | Time: 1.20s
-Episode 3440/4000 (86%) | Reward: 5.60 | Eval: 18.38 +/- 25.05 | SR: 43.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0078/15.9388 | Time: 1.21s
-Episode 3460/4000 (86%) | Reward: -228.70 | Eval: 8.74 +/- 37.68 | SR: 36.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0035/240.9448 | Time: 1.19s
-Episode 3480/4000 (87%) | Reward: 51.40 | Eval: -4.40 +/- 30.58 | SR: 26.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0086/21.7381 | Time: 1.38s
+Episode 3400/4000 (85%) | Reward: 43.30 | Eval: -5.96 +/- 83.34 | SR: 46.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0086/14.9451 | Time: 1.18s
+Episode 3420/4000 (86%) | Reward: 29.10 | Eval: 0.90 +/- 8.13 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0123/13.1749 | Time: 1.14s
+Episode 3440/4000 (86%) | Reward: 50.80 | Eval: -13.94 +/- 39.17 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0166/23.6768 | Time: 1.15s
+Episode 3460/4000 (86%) | Reward: -405.30 | Eval: 4.92 +/- 38.63 | SR: 33.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0139/434.8208 | Time: 1.19s
+Episode 3480/4000 (87%) | Reward: 51.40 | Eval: -44.92 +/- 79.81 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0062/23.8552 | Time: 1.17s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 3500 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [1, 1, 1, 1, 1, 1]
-  ArrivalSteps:    [43, 13, 26, 3, 36, 41]
+  Arrival:         [1, 1, 1, 1, 1, 0]
+  ArrivalSteps:    [18, 19, 17, 3, 26, -1]
   Collisions:      [0, 0, 0, 0, 0, 0]
-  DistToGoal:      [0, 0, 0, 0, 0, 0]
-  RewardBreakdown: arrival=20.0 distance=0.0 step=-0.6 collision=0.0 timeout=0.0 | total=19.4
+  DistToGoal:      [0, 0, 0, 0, 0, 2]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-2.0 | total=-2.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 3500/4000 (88%) | Reward: 109.50 | Eval: -47.04 +/- 103.26 | SR: 33.3% | SoC: N/A | Ms: 64.0 | Loss: 0.0356/38.2602 | Time: 1.09s
-Episode 3520/4000 (88%) | Reward: 118.80 | Eval: 3.56 +/- 37.75 | SR: 33.3% | SoC: N/A | Ms: 64.0 | Loss: 0.0364/47.1825 | Time: 0.99s
-Episode 3540/4000 (88%) | Reward: 71.00 | Eval: -119.28 +/- 112.77 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0153/20.1398 | Time: 1.20s
-Episode 3560/4000 (89%) | Reward: 67.20 | Eval: -73.28 +/- 100.02 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0111/22.9988 | Time: 1.21s
-Episode 3580/4000 (90%) | Reward: -253.60 | Eval: -133.28 +/- 129.46 | SR: 6.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0085/284.1562 | Time: 1.38s
+Episode 3500/4000 (88%) | Reward: 75.20 | Eval: 24.52 +/- 30.60 | SR: 46.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0138/21.8453 | Time: 1.19s
+Episode 3520/4000 (88%) | Reward: 73.40 | Eval: 29.58 +/- 22.65 | SR: 50.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0037/19.9294 | Time: 1.20s
+Episode 3540/4000 (88%) | Reward: 79.00 | Eval: 12.66 +/- 36.39 | SR: 40.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0115/30.1489 | Time: 1.18s
+Episode 3560/4000 (89%) | Reward: 67.20 | Eval: -39.78 +/- 114.82 | SR: 36.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0098/20.0792 | Time: 1.18s
+Episode 3580/4000 (90%) | Reward: -268.20 | Eval: -58.10 +/- 109.61 | SR: 33.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0057/261.6190 | Time: 1.17s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 3600 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [1, 0, 0, 0, 1, 1]
-  ArrivalSteps:    [16, -1, -1, -1, 10, 43]
-  Collisions:      [0, 0, 0, 1, 0, 1]
-  DistToGoal:      [0, 3, 6, 2, 0, 0]
-  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-6.0 | total=-6.6
+  Arrival:         [1, 1, 1, 0, 1, 0]
+  ArrivalSteps:    [24, 22, 11, -1, 10, -1]
+  Collisions:      [0, 5, 0, 5, 0, 0]
+  DistToGoal:      [0, 0, 0, 2, 0, 2]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-4.0 | total=-4.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 3600/4000 (90%) | Reward: 25.10 | Eval: -60.44 +/- 107.63 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0089/21.0758 | Time: 1.24s
-Episode 3620/4000 (90%) | Reward: 26.30 | Eval: -95.16 +/- 131.27 | SR: 30.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0055/16.6887 | Time: 1.26s
-Episode 3640/4000 (91%) | Reward: 106.50 | Eval: -60.50 +/- 105.46 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0233/37.0642 | Time: 1.21s
-Episode 3660/4000 (92%) | Reward: -242.80 | Eval: -104.14 +/- 123.58 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0094/246.5775 | Time: 1.25s
-Episode 3680/4000 (92%) | Reward: 50.20 | Eval: -75.32 +/- 97.03 | SR: 13.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0040/25.2511 | Time: 1.23s
+Episode 3600/4000 (90%) | Reward: 32.60 | Eval: 23.30 +/- 26.95 | SR: 46.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0099/20.3961 | Time: 1.19s
+Episode 3620/4000 (90%) | Reward: -27.50 | Eval: 14.72 +/- 13.36 | SR: 40.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0151/37.7364 | Time: 1.15s
+Episode 3640/4000 (91%) | Reward: 60.00 | Eval: -42.24 +/- 122.70 | SR: 33.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0086/36.4544 | Time: 1.17s
+Episode 3660/4000 (92%) | Reward: 6.40 | Eval: -85.80 +/- 188.43 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0092/18.6257 | Time: 1.14s
+Episode 3680/4000 (92%) | Reward: 48.70 | Eval: 24.62 +/- 28.27 | SR: 46.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0087/18.8243 | Time: 1.14s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 3700 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 1, 1, 1, 1, 1]
-  ArrivalSteps:    [-1, 17, 13, 33, 19, 11]
-  Collisions:      [0, 1, 1, 0, 0, 0]
-  DistToGoal:      [6, 0, 0, 0, 0, 0]
-  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-2.0 | total=-2.6
+  Arrival:         [0, 1, 1, 1, 1, 0]
+  ArrivalSteps:    [-1, 17, 13, 10, 15, -1]
+  Collisions:      [12, 2, 7, 12, 0, 5]
+  DistToGoal:      [2, 0, 0, 0, 0, 2]
+  RewardBreakdown: arrival=0.0 distance=0.3 step=-0.6 collision=0.0 timeout=-4.0 | total=-4.3
 ──────────────────────────────────────────────────────────────────────
 
-Episode 3700/4000 (92%) | Reward: 68.80 | Eval: -69.60 +/- 99.67 | SR: 16.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0130/25.1226 | Time: 1.20s
-Episode 3720/4000 (93%) | Reward: 74.70 | Eval: -64.66 +/- 102.40 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0156/24.6891 | Time: 1.23s
-Episode 3740/4000 (94%) | Reward: 28.80 | Eval: -95.60 +/- 128.85 | SR: 30.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0072/16.0448 | Time: 1.37s
-Episode 3760/4000 (94%) | Reward: 52.90 | Eval: 4.10 +/- 29.98 | SR: 33.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0064/17.1178 | Time: 1.20s
-Episode 3780/4000 (94%) | Reward: 45.90 | Eval: -59.98 +/- 120.12 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0053/17.6845 | Time: 1.35s
+Episode 3700/4000 (92%) | Reward: -24.30 | Eval: 28.70 +/- 21.17 | SR: 50.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0127/34.9821 | Time: 1.30s
+Episode 3720/4000 (93%) | Reward: -170.00 | Eval: -24.28 +/- 119.44 | SR: 46.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0040/273.2593 | Time: 1.31s
+Episode 3740/4000 (94%) | Reward: 50.20 | Eval: 8.62 +/- 76.77 | SR: 53.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0086/22.0329 | Time: 1.32s
+Episode 3760/4000 (94%) | Reward: 25.20 | Eval: -48.86 +/- 86.90 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0100/15.1237 | Time: 1.23s
+Episode 3780/4000 (94%) | Reward: 65.40 | Eval: -34.72 +/- 129.39 | SR: 40.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0127/19.1627 | Time: 1.28s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 3800 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [0, 1, 1, 1, 0, 0]
-  ArrivalSteps:    [-1, 11, 25, 20, -1, -1]
-  Collisions:      [1, 0, 1, 0, 18, 18]
-  DistToGoal:      [2, 0, 0, 0, 2, 2]
-  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-6.0 | total=-6.6
+  Arrival:         [0, 1, 1, 0, 0, 0]
+  ArrivalSteps:    [-1, 7, 21, -1, -1, -1]
+  Collisions:      [62, 0, 0, 62, 59, 59]
+  DistToGoal:      [5, 0, 0, 17, 6, 24]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=-8.0 timeout=-8.0 | total=-16.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 3800/4000 (95%) | Reward: -38.80 | Eval: -60.08 +/- 109.59 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0280/49.1581 | Time: 1.14s
-Episode 3820/4000 (96%) | Reward: -45.50 | Eval: -103.24 +/- 114.74 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0217/83.8481 | Time: 1.14s
-Episode 3840/4000 (96%) | Reward: 4.60 | Eval: -105.24 +/- 126.36 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0239/38.5383 | Time: 1.14s
-Episode 3860/4000 (96%) | Reward: -266.20 | Eval: -55.40 +/- 111.37 | SR: 26.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0035/220.1953 | Time: 1.14s
-Episode 3880/4000 (97%) | Reward: -205.60 | Eval: 1.00 +/- 24.79 | SR: 30.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0048/194.9552 | Time: 1.19s
+Episode 3800/4000 (95%) | Reward: -482.90 | Eval: 1.54 +/- 17.12 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0040/481.4931 | Time: 1.30s
+Episode 3820/4000 (96%) | Reward: 72.80 | Eval: 20.24 +/- 28.66 | SR: 43.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0089/27.9965 | Time: 1.23s
+Episode 3840/4000 (96%) | Reward: 76.40 | Eval: -47.42 +/- 108.51 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0098/16.3585 | Time: 1.27s
+Episode 3860/4000 (96%) | Reward: -463.20 | Eval: -24.52 +/- 106.86 | SR: 46.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0023/463.4240 | Time: 1.28s
+Episode 3880/4000 (97%) | Reward: 72.10 | Eval: 29.40 +/- 21.50 | SR: 50.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0069/23.4058 | Time: 1.29s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 3900 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
   Arrival:         [1, 1, 1, 1, 0, 1]
-  ArrivalSteps:    [11, 9, 18, 21, -1, 12]
-  Collisions:      [0, 0, 0, 1, 0, 1]
-  DistToGoal:      [0, 0, 0, 0, 5, 0]
-  RewardBreakdown: arrival=0.0 distance=0.3 step=-0.6 collision=0.0 timeout=-2.0 | total=-2.3
+  ArrivalSteps:    [11, 10, 15, 27, -1, 30]
+  Collisions:      [0, 0, 0, 4, 0, 4]
+  DistToGoal:      [0, 0, 0, 0, 2, 0]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-2.0 | total=-2.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 3900/4000 (98%) | Reward: 69.10 | Eval: -58.60 +/- 112.88 | SR: 20.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0091/19.6112 | Time: 1.14s
-Episode 3920/4000 (98%) | Reward: 29.40 | Eval: -61.48 +/- 108.57 | SR: 23.3% | SoC: N/A | Ms: 64.0 | Loss: -0.0073/16.6268 | Time: 1.16s
-Episode 3940/4000 (98%) | Reward: 75.10 | Eval: -45.02 +/- 103.41 | SR: 30.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0110/28.1259 | Time: 1.15s
-Episode 3960/4000 (99%) | Reward: 75.50 | Eval: -30.28 +/- 99.79 | SR: 36.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0088/26.1931 | Time: 1.17s
-Episode 3980/4000 (100%) | Reward: 48.70 | Eval: -59.60 +/- 120.42 | SR: 46.7% | SoC: N/A | Ms: 64.0 | Loss: -0.0123/12.8225 | Time: 1.15s
+Episode 3900/4000 (98%) | Reward: 58.00 | Eval: -23.68 +/- 122.40 | SR: 46.7% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0091/24.5517 | Time: 1.24s
+Episode 3920/4000 (98%) | Reward: 51.40 | Eval: -13.12 +/- 10.60 | SR: 20.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0054/13.6883 | Time: 1.21s
+Episode 3940/4000 (98%) | Reward: 52.80 | Eval: -56.42 +/- 99.68 | SR: 23.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0071/23.8945 | Time: 1.25s
+Episode 3960/4000 (99%) | Reward: 75.80 | Eval: -46.68 +/- 97.14 | SR: 30.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0120/25.9171 | Time: 1.23s
+Episode 3980/4000 (100%) | Reward: -488.10 | Eval: 6.06 +/- 23.20 | SR: 33.3% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0054/503.6410 | Time: 1.26s
 
 ──────────────────────────────────────────────────────────────────────
   [诊断] Episode 4000 — AGV 级详细状态
 ──────────────────────────────────────────────────────────────────────
-  Arrival:         [1, 0, 0, 1, 0, 0]
-  ArrivalSteps:    [15, -1, -1, 24, -1, -1]
-  Collisions:      [0, 46, 14, 2, 2, 60]
-  DistToGoal:      [0, 5, 2, 0, 3, 9]
-  RewardBreakdown: arrival=0.0 distance=-0.3 step=-0.6 collision=-4.0 timeout=-8.0 | total=-12.9
+  Arrival:         [1, 1, 0, 1, 1, 0]
+  ArrivalSteps:    [13, 9, -1, 30, 38, -1]
+  Collisions:      [0, 0, 0, 0, 0, 0]
+  DistToGoal:      [0, 0, 22, 0, 0, 11]
+  RewardBreakdown: arrival=0.0 distance=0.0 step=-0.6 collision=0.0 timeout=-4.0 | total=-4.6
 ──────────────────────────────────────────────────────────────────────
 
-Episode 4000/4000 (100%) | Reward: -240.60 | Eval: -30.04 +/- 99.90 | SR: 40.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0078/244.6936 | Time: 1.15s
-[图表] training_curve.png 已保存
-模型已保存到 C:\Users\manxw\Desktop\cbs\cbs_-mappo\results/all_experiments/seed20_n6_map\mappo/mappo_baseline.pt
+Episode 4000/4000 (100%) | Reward: 47.20 | Eval: -7.50 +/- 43.44 | SR: 40.0% | ESR: 0.0% | SoC: N/A | Ms: 64.0 | Loss: -0.0046/24.5306 | Time: 1.23s
+[图表] 跳过 (matplotlib 异常: [Errno 2] No such file or directory: 'results/training_curve.png')
+模型已保存到 C:\Users\manxw\Desktop\cbs\cbs_-mappo\results\all_experiments\seed20_n6_map\mappo/mappo_baseline.pt
 
 训练完成!
-最终平均奖励: -12.28
+最终平均奖励: -19.01
 [地图] 轨迹图已保存: C:\Users\manxw\Desktop\cbs\cbs_-mappo\results\all_experiments\seed20_n6_map\mappo\maps\episodes\mappo\episode_001.png
 [地图] 轨迹图已保存: C:\Users\manxw\Desktop\cbs\cbs_-mappo\results\all_experiments\seed20_n6_map\mappo\maps\episodes\mappo\episode_2000.png
 [地图] 轨迹图已保存: C:\Users\manxw\Desktop\cbs\cbs_-mappo\results\all_experiments\seed20_n6_map\mappo\maps\episodes\mappo\episode_4000.png

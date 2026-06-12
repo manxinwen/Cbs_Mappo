@@ -23,12 +23,16 @@ def plot_training_curve(history, save_path):
         axes[0].legend()
         axes[0].set_title("Reward")
 
-        axes[1].plot(history["actor_losses"], alpha=0.7, label="Actor Loss")
-        axes[1].plot(history["critic_losses"], alpha=0.7, label="Critic Loss")
+        axes[1].set_ylabel("Success Rate")
+        axes[1].set_ylim(-0.05, 1.05)
+        if history.get("eval_episode_srs"):
+            axes[1].plot(history["eval_episodes"], history["eval_success_rates"],
+                         "o-", color="steelblue", markersize=4, linewidth=1.5, label="ASR")
+            axes[1].plot(history["eval_episodes"], history["eval_episode_srs"],
+                         "s-", color="darkorange", markersize=4, linewidth=1.5, label="ESR")
         axes[1].set_xlabel("Episode")
-        axes[1].set_ylabel("Loss")
         axes[1].legend()
-        axes[1].set_title("Loss")
+        axes[1].set_title("Success Rate")
 
         plt.tight_layout()
         plt.savefig(save_path, dpi=150)

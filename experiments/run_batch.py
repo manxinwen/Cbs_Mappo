@@ -8,7 +8,7 @@ import subprocess
 import sys
 import os
 
-SEEDS = [99]
+SEEDS = [20, 42, 66,77,88]
 EPISODES = 4000
 NUM_AGENTS = 6
 MAP_FILE = "map/Map.txt"

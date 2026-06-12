@@ -500,6 +500,7 @@ class HybridMAPPOTrainer:
             "eval_rewards": [],
             "eval_stds": [],
             "eval_success_rates": [],
+            "eval_episode_srs": [],
             "eval_socs": [],
             "eval_makespans": [],
             "eval_episodes": [],
@@ -525,6 +526,7 @@ class HybridMAPPOTrainer:
                 history["eval_rewards"].append(eval_stats["eval_reward_mean"])
                 history["eval_stds"].append(eval_stats["eval_reward_std"])
                 history["eval_success_rates"].append(eval_stats["eval_success_rate"])
+                history["eval_episode_srs"].append(eval_stats["eval_episode_success_rate"])
                 history["eval_socs"].append(eval_stats["eval_soc"])
                 history["eval_makespans"].append(eval_stats["eval_makespan"])
                 history["eval_episodes"].append(episode + 1)
@@ -534,6 +536,7 @@ class HybridMAPPOTrainer:
                     f"Reward: {rollout_stats['episode_reward']:.2f} | "
                     f"Eval: {eval_stats['eval_reward_mean']:.2f} +/- {eval_stats['eval_reward_std']:.2f} | "
                     f"SR: {eval_stats['eval_success_rate']:.1%} | "
+                    f"ESR: {eval_stats['eval_episode_success_rate']:.1%} | "
                     f"SoC: {eval_stats['eval_soc']:.1f}" if eval_stats['eval_soc'] is not None else "SoC: N/A"
                     f" | Ms: {eval_stats['eval_makespan']:.1f} | "
                     f"Replan: {rollout_stats.get('episode_replan', 0)} | "

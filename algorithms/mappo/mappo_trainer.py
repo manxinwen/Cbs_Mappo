@@ -362,6 +362,7 @@ class MAPPOTrainer:
             "eval_rewards": [],
             "eval_stds": [],
             "eval_success_rates": [],
+            "eval_episode_srs": [],
             "eval_socs": [],
             "eval_makespans": [],
             "eval_episodes": [],
@@ -393,6 +394,7 @@ class MAPPOTrainer:
                 history["eval_rewards"].append(eval_stats["eval_reward_mean"])
                 history["eval_stds"].append(eval_stats["eval_reward_std"])
                 history["eval_success_rates"].append(eval_stats["eval_success_rate"])
+                history["eval_episode_srs"].append(eval_stats["eval_episode_success_rate"])
                 history["eval_socs"].append(eval_stats["eval_soc"])
                 history["eval_makespans"].append(eval_stats["eval_makespan"])
                 history["eval_episodes"].append(episode + 1)
@@ -403,6 +405,7 @@ class MAPPOTrainer:
                     f"Reward: {rollout_stats['episode_reward']:.2f} | "
                     f"Eval: {eval_stats['eval_reward_mean']:.2f} +/- {eval_stats['eval_reward_std']:.2f} | "
                     f"SR: {eval_stats['eval_success_rate']:.1%} | "
+                    f"ESR: {eval_stats['eval_episode_success_rate']:.1%} | "
                     f"{soc_str} | "
                     f"Ms: {eval_stats['eval_makespan']:.1f} | "
                     f"Loss: {update_stats['actor_loss']:.4f}/{update_stats['critic_loss']:.4f} | "
