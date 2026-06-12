@@ -129,6 +129,8 @@ class WarehouseGridEnv:
         self.episode_step = 0
         self.collision_count = 0
         self.total_reward = 0.0
+        self.last_reward_breakdown = None
+        self.agent_arrival_steps = None
 
     @property
     def _empty_cells(self):
@@ -228,6 +230,8 @@ class WarehouseGridEnv:
         self.collision_count = 0
         self.total_reward = 0.0
         self._prev_distances = {}  # 修复：清除跨 episode 的距离缓存
+        self.agent_collision_accum = [0] * self.config.num_agents
+        self.agent_arrival_steps = [-1] * self.config.num_agents
 
         # 获取智能体位置和目标（从 POGEMA 内部状态）
         self._sync_from_pogema()
@@ -354,6 +358,9 @@ class WarehouseGridEnv:
         # === 基于意图检测碰撞（POGEMA 的 soft 系统会在内部撤销冲突动作，step 后再检测永远为 0）===
         intent_collisions = self._detect_intent_collisions(actions)
         self.collision_count += sum(intent_collisions)
+        # 累加每个 agent 的碰撞次数（用于诊断）
+        for i in range(self.config.num_agents):
+            self.agent_collision_accum[i] += intent_collisions[i]
 
         # 执行 POGEMA step
         obs, base_rewards, terminated, truncated, info = self.base_env.step(pogema_actions)
@@ -371,6 +378,11 @@ class WarehouseGridEnv:
 
         # 同步最新状态
         self._sync_from_pogema()
+
+        # 记录每个 agent 首次到达目标的时刻
+        for i in range(self.config.num_agents):
+            if self.agent_done[i] and self.agent_arrival_steps[i] == -1:
+                self.agent_arrival_steps[i] = self.episode_step
 
         # 记录轨迹
         for i in range(self.config.num_agents):
@@ -403,9 +415,13 @@ class WarehouseGridEnv:
             "agent_targets": self.agent_targets,
             "agent_done": self.agent_done,
             "agent_paths": [list(p) for p in self.agent_paths],
+            "agent_collisions": list(self.agent_collision_accum),
+            "agent_arrival_steps": list(self.agent_arrival_steps),
             "success_rate": sum(self.agent_done) / self.config.num_agents,
             "makespan": self.episode_step if all(self.agent_done) else None,
         })
+        if self.last_reward_breakdown is not None:
+            info_dict["reward_breakdown"] = self.last_reward_breakdown
 
         if self.perm_obs_manager:
             info_dict["permanent_obstacles"] = self.perm_obs_manager.get_info()
@@ -476,30 +492,48 @@ class WarehouseGridEnv:
 
     def _compute_rewards(self, actions, base_rewards, done=False, intent_collisions=None):
         rewards = []
+        arrival_total = 0.0
+        distance_total = 0.0
+        step_total = 0.0
+        timeout_total = 0.0
+        collision_total = 0.0
 
         for i in range(self.config.num_agents):
             reward = 0.0
 
             # 到达奖励
-            reward += base_rewards[i] * 20
+            arrival = base_rewards[i] * 20
+            reward += arrival
+            arrival_total += arrival
 
             # 距离塑形（对称势能，不可利用）
+            distance = 0.0
             if not self.agent_done[i]:
                 old_dist = getattr(self, '_prev_distances', {}).get(i, 999)
                 new_dist = manhattan_distance(self.agent_positions[i], self.agent_targets[i])
                 if old_dist < 999:
-                    reward += 0.3 * (old_dist - new_dist)  # 靠近 +0.3, 远离 -0.3
+                    distance = 0.3 * (old_dist - new_dist)
+                    reward += distance
+            distance_total += distance
 
             # 步数惩罚
-            reward -= 0.1
+            step_penalty = -0.1
+            reward += step_penalty
+            step_total += step_penalty
 
             # 超时惩罚
+            timeout = 0.0
             if done and not self.agent_done[i]:
-                reward -= 2.0
+                timeout = -2.0
+                reward += timeout
+            timeout_total += timeout
 
             # 碰撞惩罚
+            collision = 0.0
             if intent_collisions is not None:
-                reward -= intent_collisions[i] * 2.0
+                collision = -intent_collisions[i] * 2.0
+                reward += collision
+            collision_total += collision
 
             rewards.append(reward)
 
@@ -507,6 +541,15 @@ class WarehouseGridEnv:
         self._prev_distances = {
             i: manhattan_distance(self.agent_positions[i], self.agent_targets[i])
             for i in range(self.config.num_agents)
+        }
+
+        # 记录奖励组成（不改变返回值，仅存储到实例变量供诊断用）
+        self.last_reward_breakdown = {
+            "arrival": arrival_total,
+            "distance": distance_total,
+            "step": step_total,
+            "timeout": timeout_total,
+            "collision": collision_total,
         }
 
         return rewards

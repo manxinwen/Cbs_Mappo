@@ -74,6 +74,7 @@ class MAPPOTrainer:
         # 训练统计
         self.episode_rewards = []
         self.episode_lengths = []
+        self._last_info = None  # 上一个 rollout 的最终 info，用于诊断打印
 
     def collect_rollout(self, episode: int = 0) -> Dict[str, float]:
         """
@@ -142,6 +143,9 @@ class MAPPOTrainer:
                 global_state = build_global_state(obs_list, self.grid_size, self.device)
                 next_values_tensor = self.critic(global_state).squeeze(0)
                 next_values = next_values_tensor.cpu().numpy()
+
+        # 保存最终 info（供诊断打印使用）
+        self._last_info = info
 
         return {
             "episode_reward": episode_reward,
@@ -296,6 +300,52 @@ class MAPPOTrainer:
             "eval_makespan": np.mean(total_makespans),
         }
 
+    def _print_detailed_analysis(self, episode: int):
+        """每 N 回合打印一次 agent-level 诊断信息，用于分析奖励函数和协调问题"""
+        if self._last_info is None:
+            print("\n  [诊断] 无可用 info（等待第一个 rollout 完成）")
+            return
+
+        info = self._last_info
+        agent_done = info.get("agent_done", [])
+        agent_collisions = info.get("agent_collisions", [0] * self.num_agents)
+        agent_positions = info.get("agent_positions", [])
+        agent_targets = info.get("agent_targets", [])
+        arrival_steps = info.get("agent_arrival_steps", [-1] * (len(agent_done) or self.num_agents))
+        reward_bd = info.get("reward_breakdown", {})
+
+        from utils.grid_utils import manhattan_distance
+
+        # 1. 到达状态
+        arrival = [1 if d else 0 for d in agent_done]
+
+        print(f"\n{'─' * 70}")
+        print(f"  [诊断] Episode {episode} — AGV 级详细状态")
+        print(f"{'─' * 70}")
+        print(f"  Arrival:         {arrival}")
+        print(f"  ArrivalSteps:    {arrival_steps}")
+        print(f"  Collisions:      {agent_collisions}")
+
+        # 3. 曼哈顿距离
+        if agent_positions and agent_targets:
+            dists = [
+                manhattan_distance(agent_positions[i], agent_targets[i])
+                for i in range(min(len(agent_positions), len(agent_targets)))
+            ]
+            print(f"  DistToGoal:      {dists}")
+
+        # 4. 奖励组成
+        if reward_bd:
+            arrival_r = reward_bd.get("arrival", 0)
+            distance_r = reward_bd.get("distance", 0)
+            step_r = reward_bd.get("step", 0)
+            timeout_r = reward_bd.get("timeout", 0)
+            collision_r = reward_bd.get("collision", 0)
+            total_r = arrival_r + distance_r + step_r + timeout_r + collision_r
+            print(f"  RewardBreakdown: arrival={arrival_r:.1f} distance={distance_r:.1f} step={step_r:.1f} "
+                  f"collision={collision_r:.1f} timeout={timeout_r:.1f} | total={total_r:.1f}")
+        print(f"{'─' * 70}\n")
+
     def train(self) -> Dict[str, List[float]]:
         """
         完整训练流程
@@ -323,6 +373,10 @@ class MAPPOTrainer:
             # 收集轨迹
             rollout_stats = self.collect_rollout(episode=episode + 1)
 
+            # 每 100 episode 打印一次 agent-level 诊断
+            if (episode + 1) % 100 == 0:
+                self._print_detailed_analysis(episode + 1)
+
             # 策略更新
             update_stats = self.update(rollout_stats["next_values"])
 
@@ -343,13 +397,14 @@ class MAPPOTrainer:
                 history["eval_makespans"].append(eval_stats["eval_makespan"])
                 history["eval_episodes"].append(episode + 1)
                 pct = (episode + 1) / self.config.num_episodes * 100
+                soc_str = f"SoC: {eval_stats['eval_soc']:.1f}" if eval_stats['eval_soc'] is not None else "SoC: N/A"
                 print(
                     f"Episode {episode + 1}/{self.config.num_episodes} ({pct:.0f}%) | "
                     f"Reward: {rollout_stats['episode_reward']:.2f} | "
                     f"Eval: {eval_stats['eval_reward_mean']:.2f} +/- {eval_stats['eval_reward_std']:.2f} | "
                     f"SR: {eval_stats['eval_success_rate']:.1%} | "
-                    f"SoC: {eval_stats['eval_soc']:.1f}" if eval_stats['eval_soc'] is not None else "SoC: N/A"
-                    f" | Ms: {eval_stats['eval_makespan']:.1f} | "
+                    f"{soc_str} | "
+                    f"Ms: {eval_stats['eval_makespan']:.1f} | "
                     f"Loss: {update_stats['actor_loss']:.4f}/{update_stats['critic_loss']:.4f} | "
                     f"Time: {time.time() - start_time:.2f}s"
                 )
