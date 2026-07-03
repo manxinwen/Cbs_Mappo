@@ -1,6 +1,9 @@
-"__pycache__/" 
-"*.pyc" 
-".DS_Store" 
-".vscode/" 
-"results/" 
-"*.svg" 
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+results/
+paper/
+paper1.md
+*.log
+*.gif

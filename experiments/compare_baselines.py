@@ -29,7 +29,7 @@ from utils.grid_utils import path_to_action
 
 
 # ═══════════════════════════════════════════════════════════
-#  Pure CBS (PA*) 评估函数
+#  Pure PA* 评估函数
 # ═══════════════════════════════════════════════════════════
 
 def _run_cbs_episode(env, planner, trigger, seed=None):
@@ -180,7 +180,7 @@ def _make_env_config(args, train_config):
     return WarehouseConfig(
         num_agents=train_config.get("num_agents", args.num_agents),
         size=train_config.get("size", args.size),
-        density=train_config.get("density", args.density),
+        density=args.override_density if args.override_density is not None else train_config.get("density", args.density),
         map_file_path=map_file,
         randomize_start_goal=randomize,
         obs_radius=2,
@@ -295,7 +295,7 @@ def load_and_evaluate_hybrid(results_dir, env_config, mappo_config, eval_episode
 
 
 def evaluate_cbs(env_config, eval_episodes, base_seed=42):
-    """运行 Pure CBS 评估（无需 .pt）"""
+    """运行 Pure PA* 评估（无需 .pt）"""
     env = WarehouseGridEnv(env_config)
     planner = PrioritizedAStarPlanner(
         grid=env.static_grid,
@@ -308,7 +308,7 @@ def evaluate_cbs(env_config, eval_episodes, base_seed=42):
         cooldown_steps=5,
     )
 
-    print(f"  评估 Pure CBS ({eval_episodes} episodes)...")
+    print(f"  评估 Pure PA* ({eval_episodes} episodes)...")
     eval_stats = _evaluate_cbs(env, planner, trigger, num_episodes=eval_episodes, base_seed=base_seed)
     env.close()
     return eval_stats
@@ -336,6 +336,7 @@ def main():
     parser.add_argument("--episodes", type=int, default=200, help="回退参数")
     parser.add_argument("--map_file", type=str, default=None, help="Map.txt 路径（覆盖 config.json）")
     parser.add_argument("--randomize_start_goal", action="store_true", help="每轮随机起止点（覆盖 config.json）")
+    parser.add_argument("--override_density", type=float, default=None, help="覆盖 config.json 中的障碍物密度（用于跨密度泛化测试）")
     args = parser.parse_args()
 
     results_dir = args.results_dir
@@ -365,9 +366,9 @@ def main():
     print(f"  评估: {args.eval_episodes} episodes")
     print(f"  模型目录: {results_dir}")
 
-    # ── 1. Pure CBS ──
+    # ── 1. Pure PA* ──
     print("\n" + "-" * 50)
-    print("  1/3  Pure CBS (PA*)")
+    print("  1/3  Pure PA*")
     print("-" * 50)
     start = time.time()
     cbs_eval = evaluate_cbs(env_config, args.eval_episodes, base_seed=env_config.seed + 9000)
@@ -435,7 +436,7 @@ def main():
             return "N/A"
         return format(d[k], fmt)
 
-    print(f"{'指标':<28} {'Pure CBS':<18} {'Pure MAPPO':<18} {'CBS-Hybrid':<18}")
+    print(f"{'指标':<28} {'Pure PA*':<18} {'Pure MAPPO':<18} {'CBS-Hybrid':<18}")
     print("-" * 90)
     print(f"{'评估奖励':<28} {_val(cbs_eval, 'eval_reward_mean'):<18} {_val(mappo_eval, 'eval_reward_mean'):<18} {_val(hybrid_eval, 'eval_reward_mean'):<18}")
     print(f"{'评估奖励 std':<28} {_val(cbs_eval, 'eval_reward_std'):<18} {_val(mappo_eval, 'eval_reward_std'):<18} {_val(hybrid_eval, 'eval_reward_std'):<18}")
@@ -465,7 +466,7 @@ def main():
         f.write(f"环境: {env_config.num_agents} agents, {map_desc}, {rand_desc}\n")
         f.write(f"评估 episodes: {args.eval_episodes}\n")
         f.write("=" * 90 + "\n\n")
-        f.write(f"{'指标':<28} {'Pure CBS':<18} {'Pure MAPPO':<18} {'CBS-Hybrid':<18}\n")
+        f.write(f"{'指标':<28} {'Pure PA*':<18} {'Pure MAPPO':<18} {'CBS-Hybrid':<18}\n")
         f.write("-" * 90 + "\n")
         f.write(f"{'评估奖励':<28} {_val(cbs_eval, 'eval_reward_mean'):<18} {_val(mappo_eval, 'eval_reward_mean'):<18} {_val(hybrid_eval, 'eval_reward_mean'):<18}\n")
         f.write(f"{'评估奖励 std':<28} {_val(cbs_eval, 'eval_reward_std'):<18} {_val(mappo_eval, 'eval_reward_std'):<18} {_val(hybrid_eval, 'eval_reward_std'):<18}\n")

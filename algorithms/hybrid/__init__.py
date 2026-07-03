@@ -1,9 +1,9 @@
 """
 CBS-MAPPO 深度融合模块
 
-包含：
-- PathEncoder: CBS 路径编码器
-- HybridMAPPOTrainer: 融合 CBS 全局引导与 MAPPO 局部执行的增强训练器
+本模块实现 MAPPO + PA* 深度融合方法：
+- PathEncoder: PA* 路径编码器
+- HybridMAPPOTrainer: 融合 PA* 全局引导与 MAPPO 局部执行的增强训练器
 """
 
 from algorithms.hybrid.path_encoder import PathEncoder, encode_cbs_path, merge_obs_with_path

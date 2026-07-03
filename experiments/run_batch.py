@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
 """
 6-AGV 批量训练脚本
-依次运行 seed=42/99，每个 seed 跑 MAPPO + Hybrid + CBS
+依次运行 seed=42/99，每个 seed 跑 MAPPO + Hybrid + PA*
 """
 
 import subprocess
 import sys
 import os
 
-SEEDS = [20, 42, 66,77,88]
+SEEDS = [20, 42, 66, 77, 88]
 EPISODES = 4000
 NUM_AGENTS = 6
-MAP_FILE = "map/Map.txt"
+SIZE = 16
+DENSITY = 0.3
 
 def run(cmd):
     print(f"\n{'='*70}")
@@ -23,7 +24,7 @@ def run(cmd):
     return result.returncode
 
 for seed in SEEDS:
-    base_dir = f"results/all_experiments/seed{seed}_n{NUM_AGENTS}_map"
+    base_dir = f"results/all_experiments/seed{seed}_n{NUM_AGENTS}_s{SIZE}_d{DENSITY}"
     
     print(f"\n{'#'*70}")
     print(f"# Seed {seed} / {len(SEEDS)}")
@@ -33,11 +34,13 @@ for seed in SEEDS:
     # 训练三种算法
     cmd = (
         f"python experiments/run_all.py "
-        f"--map_file {MAP_FILE} "
         f"--randomize_start_goal "
         f"--num_agents {NUM_AGENTS} "
         f"--seed {seed} "
-        f"--episodes {EPISODES}"
+        f"--episodes {EPISODES} "
+        f"--size {SIZE} "
+        f"--density {DENSITY} "
+        f"--enable_obstacles"
     )
     run(cmd)
     
@@ -59,5 +62,5 @@ for seed in SEEDS:
 
 print(f"\n{'='*70}")
 print("全部完成!")
-print(f"结果目录: results/all_experiments/seed{{20,42,99}}_n{NUM_AGENTS}_map/")
+print(f"结果目录: results/all_experiments/seed{{{SEEDS[0]},...}}_n{NUM_AGENTS}_s{SIZE}_d{DENSITY}/")
 print(f"{'='*70}")

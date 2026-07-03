@@ -182,20 +182,23 @@ class WarehouseGridEnv:
             rng = random.Random(seed) if seed is not None else random.Random()
 
             empty_cells = self._empty_cells
-            shelf_cells = self._shelf_cells
+            # 检查是否有送检点格子（value=2），有则从中选终点；没有（纯随机栅格）则从空地选
+            checkpoint_cells = [(i, j) for i in range(self.rows) for j in range(self.cols)
+                                if self.static_grid[i, j] == 2]
+            goal_cells = checkpoint_cells if checkpoint_cells else empty_cells
 
             if len(empty_cells) < self.config.num_agents:
                 raise ValueError(f"空地不足: {len(empty_cells)} < {self.config.num_agents}")
-            if len(shelf_cells) < self.config.num_agents:
-                raise ValueError(f"货架不足: {len(shelf_cells)} < {self.config.num_agents}")
+            if len(goal_cells) < self.config.num_agents:
+                raise ValueError(f"目标格不足: {len(goal_cells)} < {self.config.num_agents}")
 
             starts = rng.sample(empty_cells, self.config.num_agents)
-            goals = rng.sample(shelf_cells, self.config.num_agents)
+            goals = rng.sample(goal_cells, self.config.num_agents)
 
             start_set = set(starts)
             for i in range(self.config.num_agents):
                 while goals[i] in start_set:
-                    remaining = [g for g in shelf_cells if g not in goals[:i] and g not in start_set]
+                    remaining = [g for g in goal_cells if g not in goals[:i] and g not in start_set]
                     if not remaining:
                         raise ValueError("无法找到不重叠的终点")
                     goals[i] = rng.choice(remaining)

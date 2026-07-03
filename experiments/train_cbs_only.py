@@ -1,5 +1,5 @@
 """
-纯 CBS (PA*) 基线实验脚本
+纯 PA* 基线实验脚本
 
 不使用任何学习算法，仅依靠 PA* 规划器生成路径并直接执行。
 当永久障碍物阻断路径时，触发增量重规划。
@@ -22,7 +22,7 @@ _PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 from configs.warehouse_config import WarehouseConfig
 from envs.warehouse_grid import WarehouseGridEnv
 from planners import PrioritizedAStarPlanner, ReplanTrigger
-from HelpView.map_renderer import save_episode_trajectory
+from HelpView.map_renderer import save_episode_trajectory, save_episode_animation
 from utils.grid_utils import path_to_action
 
 
@@ -159,14 +159,14 @@ class TeeWriter:
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Pure CBS (PA*) 仿真")
+    parser = argparse.ArgumentParser(description="Pure PA* 仿真")
     parser.add_argument("--num_agents", type=int, default=4)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--episodes", type=int, default=200)
     parser.add_argument("--size", type=int, default=16, help="地图尺寸（仅随机地图模式生效）")
     parser.add_argument("--density", type=float, default=0.3, help="障碍物密度（仅随机地图模式生效）")
     parser.add_argument("--use_warehouse_map", action="store_true", help="使用真实货架+巷道布局")
-    parser.add_argument("--map_file", type=str, default="map/Map.txt", help="数字地图文件路径 (0=空地,1=障碍,2=送检点)")
+    parser.add_argument("--map_file", type=str, default=None, help="数字地图文件路径（None=随机栅格）")
     parser.add_argument("--randomize_start_goal", action="store_true", help="启用方案B: 每episode随机AGV起止点")
     parser.add_argument("--enable_obstacles", action="store_true", help="开启永久障碍物 (Phase 2)")
     parser.add_argument("--output_dir", type=str, default=None, help="输出目录（None=项目根results/）")
@@ -300,6 +300,12 @@ def main():
             agent_paths=paths,
             agent_targets=targets,
             save_path=f"{out_dir}/maps/episodes/cbs/episode_{ep_id:03d}.png",
+        )
+        save_episode_animation(
+            env,
+            agent_paths=paths,
+            save_path=f"{out_dir}/maps/episodes/cbs/animation_{ep_id:03d}.gif",
+            fps=4,
         )
 
     env.close()

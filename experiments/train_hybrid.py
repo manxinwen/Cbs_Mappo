@@ -24,7 +24,7 @@ from algorithms.mappo import obs_to_vector
 from algorithms.hybrid import HybridMAPPOTrainer, PathEncoder
 from planners import PrioritizedAStarPlanner, ReplanTrigger
 from planners.learned_trigger import LearnedReplanTrigger
-from HelpView.map_renderer import save_static_map, save_episode_trajectory
+from HelpView.map_renderer import save_static_map, save_episode_trajectory, save_episode_animation
 
 
 class TeeWriter:
@@ -47,12 +47,12 @@ def main():
     parser.add_argument("--size", type=int, default=16, help="地图尺寸（仅随机地图模式生效）")
     parser.add_argument("--density", type=float, default=0.3, help="障碍物密度（仅随机地图模式生效）")
     parser.add_argument("--use_warehouse_map", action="store_true", help="使用真实货架+巷道布局")
-    parser.add_argument("--map_file", type=str, default="map/Map.txt", help="数字地图文件路径 (0=空地,1=障碍,2=送检点)")
+    parser.add_argument("--map_file", type=str, default=None, help="数字地图文件路径（None=随机栅格）")
     parser.add_argument("--randomize_start_goal", action="store_true", help="启用方案B: 每episode随机AGV起止点")
     parser.add_argument("--learned_trigger", action="store_true", help="使用 LearnedReplanTrigger 替代手写规则")
     parser.add_argument("--output_name", type=str, default=None, help="模型文件名后缀，用于消融变体区分")
-    parser.add_argument("--no_path_encoding", action="store_true", help="消融: 不使用 CBS 路径编码")
-    parser.add_argument("--no_cbs_reward", action="store_true", help="消融: 不使用 CBS 跟随/偏离奖励")
+    parser.add_argument("--no_path_encoding", action="store_true", help="消融: 不使用 PA* 路径编码")
+    parser.add_argument("--no_cbs_reward", action="store_true", help="消融: 不使用 PA* 跟随/偏离奖励")
     parser.add_argument("--no_replan", action="store_true", help="消融: 永不触发重规划")
     parser.add_argument("--always_replan", action="store_true", help="消融: 每步强制重规划")
     parser.add_argument("--enable_obstacles", action="store_true", help="开启永久障碍物 (Phase 2)")
@@ -207,6 +207,12 @@ def main():
                 agent_paths=history["agent_paths"][idx],
                 agent_targets=targets,
                 save_path=f"{out_dir}/maps/episodes/hybrid/episode_{ep_id:03d}.png",
+            )
+            save_episode_animation(
+                env,
+                agent_paths=history["agent_paths"][idx],
+                save_path=f"{out_dir}/maps/episodes/hybrid/animation_{ep_id:03d}.gif",
+                fps=4,
             )
 
     log_file.close()

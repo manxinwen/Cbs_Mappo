@@ -1,7 +1,7 @@
 """
 MAPPO 基线训练脚本
 
-训练纯 MAPPO（无 CBS 引导）作为后续对比实验的基线。
+训练纯 MAPPO（无 PA* 引导）作为后续对比实验的基线。
 
 用法:
     python experiments/train_mappo.py
@@ -21,7 +21,7 @@ from configs.warehouse_config import WarehouseConfig
 from configs.mappo_config import MAPPOConfig
 from envs.warehouse_grid import WarehouseGridEnv
 from algorithms.mappo import MAPPOTrainer, obs_to_vector
-from HelpView.map_renderer import save_static_map, save_episode_trajectory
+from HelpView.map_renderer import save_static_map, save_episode_trajectory, save_episode_animation
 
 
 def compute_obs_dim(env):
@@ -53,7 +53,7 @@ def main():
     parser.add_argument("--size", type=int, default=16, help="地图尺寸（仅随机地图模式生效）")
     parser.add_argument("--density", type=float, default=0.3, help="障碍物密度（仅随机地图模式生效）")
     parser.add_argument("--use_warehouse_map", action="store_true", help="使用真实货架+巷道布局")
-    parser.add_argument("--map_file", type=str, default="map/Map.txt", help="数字地图文件路径 (0=空地,1=障碍,2=送检点)")
+    parser.add_argument("--map_file", type=str, default=None, help="数字地图文件路径（None=随机栅格）")
     parser.add_argument("--randomize_start_goal", action="store_true", help="启用方案B: 每episode随机AGV起止点")
     parser.add_argument("--enable_obstacles", action="store_true", help="开启永久障碍物 (Phase 2)")
     parser.add_argument("--output_name", type=str, default=None, help="模型文件名后缀，用于区分种子/变体")
@@ -167,6 +167,12 @@ def main():
                 agent_paths=history["agent_paths"][idx],
                 agent_targets=targets,
                 save_path=f"{out_dir}/maps/episodes/mappo/episode_{ep_id:03d}.png",
+            )
+            save_episode_animation(
+                env,
+                agent_paths=history["agent_paths"][idx],
+                save_path=f"{out_dir}/maps/episodes/mappo/animation_{ep_id:03d}.gif",
+                fps=4,
             )
 
     log_file.close()

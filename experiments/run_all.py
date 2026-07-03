@@ -30,7 +30,7 @@ ALGORITHMS = {
     },
     "cbs": {
         "script": "experiments/train_cbs_only.py",
-        "name": "Pure CBS",
+        "name": "Pure PA*",
         "model": None,
     },
 }
@@ -334,7 +334,7 @@ def main():
     parser.add_argument("--size", type=int, default=16)
     parser.add_argument("--density", type=float, default=0.3)
     parser.add_argument("--use_warehouse_map", action="store_true", help="使用真实货架+巷道布局")
-    parser.add_argument("--map_file", type=str, default="map/Map.txt", help="数字地图文件路径")
+    parser.add_argument("--map_file", type=str, default=None, help="数字地图文件路径（None=随机栅格）")
     parser.add_argument("--randomize_start_goal", action="store_true", help="启用方案B: 每episode随机AGV起止点")
     parser.add_argument("--learned_trigger", action="store_true", help="Hybrid使用LearnedReplanTrigger替代手写规则")
     parser.add_argument("--enable_obstacles", action="store_true", help="开启永久障碍物 (Phase 2)")

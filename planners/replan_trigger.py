@@ -7,8 +7,8 @@
 3. 防抖动：冷却期机制避免频繁触发
 
 触发条件（组合逻辑，满足任一即触发）：
-- 路径阻断检测 (Path Blockage): CBS 路径上出现了永久障碍物
-- 执行偏差阈值 (Deviation Threshold): AGV 实际位置偏离 CBS 路径过远
+- 路径阻断检测 (Path Blockage): PA* 路径上出现了永久障碍物
+- 执行偏差阈值 (Deviation Threshold): AGV 实际位置偏离 PA* 路径过远
 """
 
 import math
@@ -34,7 +34,7 @@ class ReplanTrigger:
                 - >= 1.0: 路径上只要出现 1 个永久障碍即触发
                 - < 1.0: 按路径被阻断比例触发（如 0.5 表示阻断 50% 触发）
             deviation_threshold: 执行偏差阈值（格子数）
-                - AGV 当前位置与 CBS 路径最近点的欧氏距离超过此值即触发
+                - AGV 当前位置与 PA* 路径最近点的欧氏距离超过此值即触发
             cooldown_steps: 冷却期步数
                 - 上次触发后至少经过 cooldown_steps 才能再次触发
         """
@@ -57,7 +57,7 @@ class ReplanTrigger:
         Args:
             agent_id: 智能体 ID（用于日志）
             current_pos: 当前位置 (x, y)
-            cbs_path: CBS 规划的空间路径 [(x,y), ...]（不含时间维度）
+            cbs_path: PA* 规划的空间路径 [(x,y), ...]（不含时间维度）
             permanent_obstacles: 当前永久障碍物位置集合
             current_step: 当前环境步数
 
@@ -90,7 +90,7 @@ class ReplanTrigger:
                 return True, f"blockage_ratio({ratio:.2f})"
 
         # 条件 2: 执行偏差阈值
-        # 计算当前位置到 CBS 路径最近点的欧氏距离
+        # 计算当前位置到 PA* 路径最近点的欧氏距离
         min_dist = float('inf')
         for px, py in cbs_path:
             dist = math.sqrt((current_pos[0] - px) ** 2 + (current_pos[1] - py) ** 2)
@@ -115,7 +115,7 @@ class ReplanTrigger:
 
         Args:
             agent_positions: 所有智能体当前位置
-            cbs_paths: 所有智能体的 CBS 路径
+            cbs_paths: 所有智能体的 PA* 路径
             permanent_obstacles: 当前永久障碍物集合
             current_step: 当前环境步数
 
